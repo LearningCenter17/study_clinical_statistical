@@ -112,6 +112,7 @@ title: 知识库索引
 - [GOT-ni-hypothesis-direction](cards/design/GOT-ni-hypothesis-direction.md) — 非劣效 H₀ 的 ≤ / ≥ 取决于终点"好"的方向；CI 上限 / 下限与 Δ 的比较
 - [CON-stratified-randomization](cards/design/CON-stratified-randomization.md) — 分层随机化不增加样本量（样本量为合并后的整体比较而算）；分层什么时候真正有用（大样本下大不均衡本就罕见；小样本、亚组、analyze as randomized、提高精确度）；过度分层的三个真正问题（不完整区组致均衡变差、稀疏单元格、误分层）；限制层数、合并类别、minimization、协变量调整；总层数 ≪ N / 区组大小；亚组须单独证明疗效时才加人
 - [CON-prognostic-factor](cards/design/CON-prognostic-factor.md) — 预后因素（不论治疗都影响结局的基线特征）的例子与判断依据；强预后因素为何要分层（分期不均衡扭曲疗效的例子）；预后因素 vs 预测因素（HER2）及各自在设计中的用途
+- [CON-simon-two-stage](cards/design/CON-simon-two-stage.md) — Simon 两阶段设计（Phase II 单臂）：第一阶段有效人数 ≤ r₁ 即因无效停止，总有效人数 > r 才宣布有效；由 p₀、p₁、α、β 经二项分布搜索 (n₁, r₁, n, r)；optimal（H₀ 下期望样本量最小）vs minimax（n 最小）；只因无效停、不因有效停；TASKIN 例子中对照组只用于核对 p₀
 
 待建：事件数换算成总人数（入组 / 随访 / 脱落假设）、非劣效界值 Δ 的确定、期中分析与 alpha spending（O'Brien-Fleming、Pocock、Lan-DeMets）
 
