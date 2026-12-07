@@ -214,6 +214,9 @@ title: 中英术语对照
 | 最大耐受剂量 | maximum tolerated dose | MTD | [CON-dose-escalation-design](cards/design/CON-dose-escalation-design.md) |
 | 基于规则 / 基于模型 / 模型辅助的设计 | rule-based / model-based / model-assisted designs | 3+3 / CRM、BLRM / BOIN | [CON-dose-escalation-design](cards/design/CON-dose-escalation-design.md) |
 | 剂量扩展 | dose expansion | | [CON-dose-escalation-design](cards/design/CON-dose-escalation-design.md) |
+| Simon 两阶段设计 | Simon's two-stage design | | [CON-simon-two-stage](cards/design/CON-simon-two-stage.md) |
+| 最优设计 / 极小极大设计 † | optimal design / minimax design | | [CON-simon-two-stage](cards/design/CON-simon-two-stage.md) |
+| 因无效提前停止 † | early stopping for futility | | [CON-simon-two-stage](cards/design/CON-simon-two-stage.md) |
 
 ## 人群与数据集
 
