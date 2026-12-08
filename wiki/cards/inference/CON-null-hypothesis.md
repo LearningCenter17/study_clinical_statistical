@@ -2,10 +2,10 @@
 id: CON-null-hypothesis
 title: "零假设的定义（Null Hypothesis, H₀）"
 categories: [inference, hypothesis-testing, null-hypothesis, superiority, non-inferiority, design]
-related: [CON-p-value, MTH-t-test, CON-hazard-ratio, CON-estimand, GOT-ni-hypothesis-direction, CON-logrank-vs-cox, CON-test-statistic, CON-type-I-II-error, GOT-ttest-student-vs-welch, CON-confidence-interval, CON-ni-sample-size, CON-sample-size-power]
+related: [CON-p-value, MTH-t-test, CON-hazard-ratio, CON-estimand, GOT-ni-hypothesis-direction, CON-logrank-vs-cox, CON-test-statistic, CON-type-I-II-error, GOT-ttest-student-vs-welch, CON-confidence-interval, CON-ni-sample-size, CON-sample-size-power, CON-analysis-sets]
 sources: ["Claude 对话（inbox: p_value_h0.md）", "Claude 对话（inbox: ni_h0_direction.md）"]
 status: draft
-updated: 2026-11-18
+updated: 2026-12-08
 ---
 
 > 出处待补：本卡内容来自 Claude 对话（inbox: p_value_h0.md、ni_h0_direction.md），属 AI 生成内容，未引用原始文献。
@@ -25,7 +25,7 @@ H₀ 通常就是**"你想推翻的那个说法"**。定义 H₀ 就是用一句
 | 要素 | 问题 | 本例 |
 |---|---|---|
 | ① 终点（Endpoint） | 比较什么指标？ | 第 12 周收缩压较基线的变化值 |
-| ② 人群（Population） | 在哪些人里比较？ | 所有随机化的患者（ITT / FAS） |
+| ② 人群（Population） | 在哪些人里比较？ | 所有随机化的患者（ITT / FAS，分析集定义见 [CON-analysis-sets](../estimand/CON-analysis-sets.md)） |
 | ③ 参数（Parameter） | 用什么量衡量差别？ | 两组**总体**均值之差 μ_新药 − μ_安慰剂 |
 | ④ 方向（Direction） | 单侧还是双侧？ | 双侧，α = 0.05 |
 

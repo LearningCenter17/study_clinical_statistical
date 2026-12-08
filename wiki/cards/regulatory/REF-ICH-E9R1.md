@@ -2,10 +2,10 @@
 id: REF-ICH-E9R1
 title: ICH E9(R1) 临床试验中的估计目标与敏感性分析
 categories: [guidance, ich, estimand]
-related: [CON-estimand, GOT-ice-reason-collection, CON-sensitivity-analysis, CON-missing-data]
+related: [CON-estimand, GOT-ice-reason-collection, CON-sensitivity-analysis, CON-missing-data, CON-analysis-sets]
 sources: [ICH E9(R1) Addendum, Step 4, 2019-11-20]
 status: draft
-updated: 2026-11-18
+updated: 2026-12-08
 ---
 
 ## 基本信息
