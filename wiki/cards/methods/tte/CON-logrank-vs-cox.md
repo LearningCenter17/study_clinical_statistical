@@ -2,10 +2,10 @@
 id: CON-logrank-vs-cox
 title: "log-rank 检验与 Cox 模型的分工（Log-rank Test vs Cox Model）"
 categories: [survival, log-rank, cox, hazard-ratio, proportional-hazards, sas]
-related: [CON-hazard-ratio, CON-null-hypothesis, CON-p-value, CON-test-statistic, CON-confirmatory-methods-overview, CON-confidence-interval, CON-stratified-randomization, WF-sample-size-calc, CON-ci-width, CON-sample-size-power, CON-survival-analysis-overview, MTH-kaplan-meier, CON-reliability-engineering, CON-km-logrank-cox-example]
+related: [CON-hazard-ratio, CON-null-hypothesis, CON-p-value, CON-test-statistic, CON-confirmatory-methods-overview, CON-confidence-interval, CON-stratified-randomization, WF-sample-size-calc, CON-ci-width, CON-sample-size-power, CON-survival-analysis-overview, MTH-kaplan-meier, CON-reliability-engineering, CON-km-logrank-cox-example, MTH-stratified-logrank]
 sources: ["Claude 对话（inbox: logrank_vs_cox.md）", "Claude 对话（inbox: CI_HR.md）", "Claude 对话（inbox: KM_log_rank_cox_1.md）"]
 status: draft
-updated: 2026-11-19
+updated: 2026-12-08
 ---
 
 > 出处待补：本卡内容来自 Claude 对话（inbox: logrank_vs_cox.md），属 AI 生成内容，未引用原始文献。需对照生存分析教材（如 Collett、Klein & Moeschberger）及 SAS PROC LIFETEST / PHREG 文档核实。
@@ -93,6 +93,8 @@ run;
 `cnsr(1)` 表示 CNSR = 1 为删失（ADaM ADTTE 惯例）。
 
 > 补充（Claude）：分层时，LIFETEST 用 `strata stratvar / group=trt test=logrank;`，PHREG 在 MODEL 后加 `strata stratvar;`。待核实。
+>
+> 更新（2026-12-08）：后续材料 KM_log_rank_stratification.md 给出了同样的 LIFETEST 写法（`strata` 后写分层变量、`group=` 写比较组），并说明把治疗组直接写进 `strata` 得到的是不分层的比较。分层 log-rank 的公式、假设与代码见 [MTH-stratified-logrank](MTH-stratified-logrank.md)。PHREG 的写法仍待核实。
 
 ### R
 
@@ -125,6 +127,7 @@ ADTTE 中 CNSR = 1 表示删失，所以 R 的事件指示变量是 `1 - CNSR`�
 - [CON-p-value](../../inference/CON-p-value.md)
 - [CON-reliability-engineering](../../non-clinical/CON-reliability-engineering.md)：制造业的可靠性工程（生存分析的非临床应用）
 - [CON-km-logrank-cox-example](CON-km-logrank-cox-example.md)：KM → log-rank → Cox 的 10 人串算
+- [MTH-stratified-logrank](MTH-stratified-logrank.md)：分层 log-rank 的公式、假设与 SAS / R 代码
 
 ## 出处
 

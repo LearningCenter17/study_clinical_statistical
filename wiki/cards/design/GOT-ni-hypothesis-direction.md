@@ -2,7 +2,7 @@
 id: GOT-ni-hypothesis-direction
 title: "非劣效假设的方向写反（Non-inferiority H₀ Direction）"
 categories: [non-inferiority, null-hypothesis, confidence-interval, design, sap, forest-plot]
-related: [CON-null-hypothesis, CON-hazard-ratio, CON-p-value, CON-type-I-II-error, CON-confidence-interval, CON-sample-size-power, CON-ni-sample-size]
+related: [CON-null-hypothesis, CON-hazard-ratio, CON-p-value, CON-type-I-II-error, CON-confidence-interval, CON-sample-size-power, CON-ni-sample-size, TLF-forest-plot]
 sources: ["Claude 对话（inbox: ni_h0_direction.md）"]
 status: draft
 updated: 2026-11-10

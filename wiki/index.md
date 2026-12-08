@@ -47,10 +47,11 @@ title: 知识库索引
 
 ### 2.4 常见误区与结果解读
 
-- [CON-confidence-interval](cards/inference/CON-confidence-interval.md) — CI 的定义与三个组成部分（估计值 ± 临界值 × SE）；"95%"的正确含义（重复试验的覆盖率，套圈类比）；95% CI 与双侧 α = 0.05 检验的等价关系、0（或 1）在不在 CI 内、不显著 ≠ 没差别、结果报告示例
+- [CON-confidence-interval](cards/inference/CON-confidence-interval.md) — CI 的定义与三个组成部分（估计值 ± 临界值 × SE）；"95%"的正确含义（重复试验的覆盖率，套圈类比）；95% CI 与双侧 α = 0.05 检验的等价关系、0（或 1）在不在 CI 内、不显著 ≠ 没差别（HR 0.77，CI 0.52–1.14 跨 1 的例子：由 CI 倒推 SE 与 p、CI 宽窄与是否跨 1 的四种情形）、结果报告示例
 - [MTH-ci-construction](cards/inference/MTH-ci-construction.md) — CI 怎么构造：1.96 vs t 临界值（小样本用 1.96 覆盖率不足）；不同统计量的方法（均值用 t、比例用 Clopper-Pearson / Wilson / Newcombe、HR / OR 在 log 尺度用 z）及 HR 算例
 - [CON-credible-interval](cards/inference/CON-credible-interval.md) — 置信区间 vs 贝叶斯可信区间（CrI）：两派对"概率"的理解、先验与后验、27/60 应答率的两种区间（`binom.test` vs `qbeta`）、临床试验中何时用 CrI 及 CSR 的规范写法
 - [CON-ci-width](cards/inference/CON-ci-width.md) — CI 宽度由什么决定（SD、n、置信水平、分析方法、率的大小、事件数）；生存终点看事件数 SE(log HR) ≈ 2/√D；窄 CI ≠ 结论可靠（偏倚、临床意义）
+- [TLF-forest-plot](cards/methods/TLF-forest-plot.md) — 森林图怎么读：方块 = 点估计、横线 = 95% CI，碰到 HR = 1 竖虚线即跨 1（p > 0.05）；对数刻度使获益与有害对称显示；横线长 = 估计不精确；方块按权重 / 事件数缩放；ggplot2 画法
 - [GOT-skewed-small-sample](cards/methods/continuous/GOT-skewed-small-sample.md) — 小样本偏态（CRP 例子）：均值本身不可靠，Welch 也救不了；log 转换（几何均数比）或 Mann-Whitney；方法须预先指定
 
 待建：P 值的常见误解（2.4）、单侧 vs 双侧检验辨析（2.4）
@@ -86,6 +87,7 @@ title: 知识库索引
 - [CON-censoring](cards/methods/tte/CON-censoring.md) — 删失的定义；常见原因（行政删失、失访、撤回同意、按 SAP 规则主动删失，如 PFS 中开始新抗肿瘤治疗）；删失日期取"最后一次能确认事件未发生"的日期（OS 最后确认存活、PFS 最后一次充分肿瘤评估）；ADTTE 中 CNSR（1 及以上区分删失原因）/ ADT / EVNTDESC / CNSDTDSC，先把 SAP 规则整理成表；右 / 区间 / 左删失，KM 只能处理右删失
 - [CON-hazard-ratio](cards/methods/tte/CON-hazard-ratio.md) — HR 的含义（瞬时速率之比）、HR = 1 作为 H₀；为什么在 log 尺度分析；CI 与 Wald P 值算例、CI 不对称及 TLF QC（log 尺度等距、四舍五入导致的偏差、用全精度 β / SE 反算比对）；报告怎么读、HR ≠ 事件人数比例；R `summary(coxph)` 输出列对照
 - [CON-logrank-vs-cox](cards/methods/tte/CON-logrank-vs-cox.md) — log-rank（曲线相同、给 P 值）与 Cox（HR = 1、给 HR 和 CI）的 H₀、分工、P 值与 CI 偶尔不一致的原因；SAS / R（分层 coxph、survdiff）代码
+- [MTH-stratified-logrank](cards/methods/tte/MTH-stratified-logrank.md) — 分层 log-rank：层内算 O − E 与方差再跨层加总（风险集按层构建）、公式；为什么分层（基线风险不同、analyze as you randomize，不分层偏保守）；各层效应方向不一致时正负相抵、层太多太小时效能下降；配套分层 Cox 估 HR；R `strata()`、SAS `strata … / group=`；分层与不分层结果的比较
 
 待建：KM 置信区间（Greenwood 方差、log / log-log 变换）、RMST 实现、竞争风险、Cox 模型细节（分层、协变量、ties）、比例风险假设检验方法
 

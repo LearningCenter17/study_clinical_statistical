@@ -2,10 +2,10 @@
 id: CON-stratified-randomization
 title: "分层随机化与过度分层（Stratified Randomization and Over-stratification）"
 categories: [design, randomization, stratification, stratified-randomization, over-stratification, block-randomization, minimization, sample-size, irt, subgroup]
-related: [CON-sample-size-power, CON-covariate, MTH-CMH, CON-logrank-vs-cox, CON-sensitivity-analysis, CON-prognostic-factor, CON-unequal-allocation, MTH-breslow-day, CON-survival-analysis-overview]
+related: [CON-sample-size-power, CON-covariate, MTH-CMH, CON-logrank-vs-cox, CON-sensitivity-analysis, CON-prognostic-factor, CON-unequal-allocation, MTH-breslow-day, CON-survival-analysis-overview, MTH-stratified-logrank]
 sources: ["Claude 对话（inbox: stratification_sample.md）", "Claude 对话（inbox: stratification_example_check.md）", "Claude 对话（inbox: stratification_imbalance_correction.md）"]
 status: draft
-updated: 2026-11-18
+updated: 2026-12-08
 ---
 
 > 出处待补：本卡内容来自 Claude 对话（inbox: stratification_sample.md、stratification_example_check.md、stratification_imbalance_correction.md），属 AI 生成内容，未引用原始文献。建议对照 ICH E9 第 2.3 节（随机化）、EMA *Guideline on adjustment for baseline covariates in clinical trials*（2015）。
@@ -58,6 +58,8 @@ updated: 2026-11-18
 - **提高精确度**：通过分析时的分层或协变量调整（见 [CON-covariate](../methods/continuous/CON-covariate.md)）。
 
 > 补充（Claude）：材料说 "analyze as randomized" 是"前面提到"的，但本知识库此前没有收录。它的常见表述是：分析模型应包含随机化时使用的分层因素；只分层随机、分析不调整，会使方差估计偏保守（I 类错误偏低、power 损失）。待 Li 核实（可对照 EMA 协变量调整指南、ICH E9）。
+>
+> 更新（2026-12-08）：后续材料 KM_log_rank_stratification.md 也写道"如果随机化分层了而分析不分层，检验往往偏保守，名义 α 下实际的 I 类错误率偏低，效能也有损失"，与上面的说法一致；以生存终点为例的展开见 [MTH-stratified-logrank](../methods/tte/MTH-stratified-logrank.md#为什么要分层)。两份材料都是 AI 对话，仍待对照 ICH E9 / EMA 指南核实。
 
 ## 分层太多的真正问题
 
@@ -124,6 +126,7 @@ updated: 2026-11-18
 - [CON-covariate](../methods/continuous/CON-covariate.md)：分层因素作为协变量
 - [MTH-CMH](../methods/binary/MTH-CMH.md)：分层分析二分类 / 有序终点
 - [CON-logrank-vs-cox](../methods/tte/CON-logrank-vs-cox.md)：分层 log-rank 与分层 Cox
+- [MTH-stratified-logrank](../methods/tte/MTH-stratified-logrank.md)：分层 log-rank 的公式与局限（各层效应方向不一致、层太小）
 
 ## 出处
 
