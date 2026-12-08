@@ -2,13 +2,13 @@
 id: CON-confidence-interval
 title: "置信区间（Confidence Interval）：含义、构成、解读及与 P 值的对应"
 categories: [inference, confidence-interval, p-value, hypothesis-testing, effect-size, reporting, point-estimate, standard-error, coverage]
-related: [MTH-ci-construction, CON-credible-interval, CON-ci-width, CON-p-value, CON-type-I-II-error, MTH-t-test, GOT-ttest-student-vs-welch, CON-hazard-ratio, GOT-ni-hypothesis-direction, CON-null-hypothesis, CON-parametric-vs-nonparametric, GOT-skewed-small-sample, CON-normal-distribution, CON-response-rate, CON-t-distribution, CON-degrees-of-freedom, CON-dose-escalation-design, CON-covariate, CON-sample-size-power, CON-missing-data, CON-logrank-vs-cox, WF-sample-size-calc, CON-unequal-allocation, CODE-ttest-sas-r-python, CON-odds-ratio, CON-km-logrank-cox-example]
-sources: ["Claude 对话（inbox: summary_p.md）", "Claude 对话（inbox: CI_1.md）", "Claude 对话（inbox: CI_1_correction.md）", "Claude 对话（inbox: CI_bayesian.md）"]
+related: [MTH-ci-construction, CON-credible-interval, CON-ci-width, CON-p-value, CON-type-I-II-error, MTH-t-test, GOT-ttest-student-vs-welch, CON-hazard-ratio, GOT-ni-hypothesis-direction, CON-null-hypothesis, CON-parametric-vs-nonparametric, GOT-skewed-small-sample, CON-normal-distribution, CON-response-rate, CON-t-distribution, CON-degrees-of-freedom, CON-dose-escalation-design, CON-covariate, CON-sample-size-power, CON-missing-data, CON-logrank-vs-cox, WF-sample-size-calc, CON-unequal-allocation, CODE-ttest-sas-r-python, CON-odds-ratio, CON-km-logrank-cox-example, TLF-forest-plot]
+sources: ["Claude 对话（inbox: summary_p.md）", "Claude 对话（inbox: CI_1.md）", "Claude 对话（inbox: CI_1_correction.md）", "Claude 对话（inbox: CI_bayesian.md）", "Claude 对话（inbox: CI_cross_1.md）"]
 status: draft
-updated: 2026-11-19
+updated: 2026-12-08
 ---
 
-> 出处待补：本卡内容来自 Claude 对话（inbox: summary_p.md、CI_1.md、CI_1_correction.md、CI_bayesian.md），属 AI 生成内容，未引用原始文献。示例数值已由 Claude 在 R 4.5.2 中复核。
+> 出处待补：本卡内容来自 Claude 对话（inbox: summary_p.md、CI_1.md、CI_1_correction.md、CI_bayesian.md、CI_cross_1.md），属 AI 生成内容，未引用原始文献。示例数值已由 Claude 在 R 4.5.2 中复核。
 >
 > 拆分记录（2026-11-17）：本卡原先还包含 CI 的构造方法、贝叶斯可信区间和 CI 宽度，已按"一个知识点一张卡"拆出到下面三张卡，内容未改写：
 >
@@ -106,6 +106,45 @@ CI 能提供的信息比 P 值多：
 
 与 power 的关系见 [CON-type-I-II-error](CON-type-I-II-error.md#最重要的解读原则不显著--无效)。
 
+### 例：HR 0.77（95% CI 0.52–1.14），区间跨过 1
+
+来源：CI_cross_1.md。
+
+区间跨过 1，意思是**数据和"没有效果"（HR = 1）仍然兼容**，不能排除治疗无效，甚至不能排除治疗有害（HR 小于 / 大于 / 等于 1 的含义见 [CON-hazard-ratio](../methods/tte/CON-hazard-ratio.md#hr-的三种情况)）。
+
+95% CI 0.52–1.14 表示，与数据相符的真实 HR 范围很宽。它可能是 0.52，即风险降低 48%，获益很大；也可能是 1.14，即风险**增加** 14%。从这组数据无法判断效应的方向。
+
+**跨过 1 等于双侧 p > 0.05**（对偶关系见上一节"CI 与 P 值的对应"）。用这组数字倒推（HR 的 CI 在 log 尺度上是对称的）：
+
+- 点估计 ≈ √(0.52 × 1.14) ≈ **0.77**
+- log HR ≈ −0.26，SE ≈ (ln 1.14 − ln 0.52) / 3.92 ≈ 0.20
+- z ≈ −1.30，p ≈ **0.19**
+
+> 数值复核（Claude，R 4.5.2）：点估计 0.770，log HR = −0.261，SE = 0.200，z = −1.31，双侧 p = 0.192，与材料一致。3.92 = 2 × 1.96，即 95% CI 在 log 尺度上的总宽度是 3.92 个 SE。
+
+所以主要终点如果是这个结果，按预设的 α 就是没有达到统计学显著，试验不能宣称成功。这就是它"不好"的主要原因，监管上尤其如此。
+
+**但"不显著"不等于"没效果"**：
+
+- 点估计 0.77 指向获益，风险约降低 23%。
+- 区间宽，说明**估计不精确**。常见原因是事件数太少、样本量不足或效能不够，而不是证明了药物无效。
+- 不显著只说明"证据不足"，不能当作"有证据表明没有差异"。要说明"没有效果"，需要区间很窄、紧贴 1，比如 0.95–1.05。
+
+**实际怎么解读**：
+
+| 情形 | 解读 |
+|---|---|
+| CI 整体 < 1（如 0.60–0.90） | 有统计学显著的获益 |
+| CI 跨 1 但很宽（如 0.52–1.14） | 结论不确定，数据量不足以下判断 |
+| CI 跨 1 且很窄（如 0.95–1.05） | 基本可以认为没有临床意义的差异 |
+| CI 整体 > 1 | 有统计学显著的害处 |
+
+本例属于第二种：方向有利，但证据不够。如果这是亚组分析或次要终点，一般只作为描述性结果报告，不做确证性结论。
+
+> 补充（Claude）：表中"CI 跨 1 且很窄 → 基本可以认为没有临床意义的差异"是描述性的读法；要在确证意义上下"没有差异"的结论，仍需预先设定界值的等效性 / 非劣效设计（见上文）。
+
+这四种情形在森林图上的样子见 [TLF-forest-plot](../methods/TLF-forest-plot.md)。
+
 ## 报告示例
 
 用 [CODE-ttest-sas-r-python](../methods/continuous/CODE-ttest-sas-r-python.md#同一组数据python--r--sas) 中的示例数据（A 组 115, 120, 125, 130, 128；B 组 105, 110, 108, 112, 109）：
@@ -136,6 +175,7 @@ CI 能提供的信息比 P 值多：
 - [CON-hazard-ratio](../methods/tte/CON-hazard-ratio.md)：比值类效应量的 CI 看是否跨 1
 - [CON-response-rate](../methods/binary/CON-response-rate.md)：率的 CI 示例（ORR）
 - [CON-km-logrank-cox-example](../methods/tte/CON-km-logrank-cox-example.md)：log-rank p 与 Cox HR 的 CI 结论一致的算例
+- [TLF-forest-plot](../methods/TLF-forest-plot.md)：森林图上看 CI 是否跨 1
 
 ## 出处
 
@@ -143,3 +183,4 @@ CI 能提供的信息比 P 值多：
 - Claude 对话（inbox: CI_1.md；AI 生成，原始出处待补）
 - Claude 对话（inbox: CI_1_correction.md；AI 生成，原始出处待补）
 - Claude 对话（inbox: CI_bayesian.md；AI 生成，原始出处待补）
+- Claude 对话（inbox: CI_cross_1.md；AI 生成，原始出处待补）

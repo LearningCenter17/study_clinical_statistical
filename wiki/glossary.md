@@ -53,6 +53,7 @@ title: 中英术语对照
 | 标准误 | standard error | SE | [MTH-t-test](cards/methods/continuous/MTH-t-test.md) |
 | 效应量 | effect size | | [CON-sample-size-power](cards/design/CON-sample-size-power.md) |
 | 置信区间 | confidence interval | CI | [CON-confidence-interval](cards/inference/CON-confidence-interval.md) |
+| 森林图 | forest plot | | [TLF-forest-plot](cards/methods/TLF-forest-plot.md) |
 | 点估计 | point estimate † | | [CON-confidence-interval](cards/inference/CON-confidence-interval.md) |
 | 覆盖率 | coverage | | [CON-confidence-interval](cards/inference/CON-confidence-interval.md) |
 | 可信区间 | credible interval | CrI | [CON-credible-interval](cards/inference/CON-credible-interval.md) |
@@ -130,6 +131,8 @@ title: 中英术语对照
 | 风险比 | hazard ratio | HR | [CON-hazard-ratio](cards/methods/tte/CON-hazard-ratio.md) |
 | 比例风险 | proportional hazards | PH | [CON-hazard-ratio](cards/methods/tte/CON-hazard-ratio.md) |
 | log-rank 检验 | log-rank test | | [CON-logrank-vs-cox](cards/methods/tte/CON-logrank-vs-cox.md) |
+| 分层 log-rank 检验 | stratified log-rank test † | | [MTH-stratified-logrank](cards/methods/tte/MTH-stratified-logrank.md) |
+| 分层 Cox 模型 | stratified Cox model † | | [MTH-stratified-logrank](cards/methods/tte/MTH-stratified-logrank.md) |
 | Cox 模型 | Cox proportional hazards model | | [CON-logrank-vs-cox](cards/methods/tte/CON-logrank-vs-cox.md) |
 | 删失 | censoring | CNSR | [CON-censoring](cards/methods/tte/CON-censoring.md) |
 | 似然 | likelihood | | [CON-survival-analysis-overview](cards/methods/tte/CON-survival-analysis-overview.md) |
@@ -207,6 +210,7 @@ title: 中英术语对照
 | 非劣效 / 非劣效界值 | non-inferiority / non-inferiority margin | NI / M | [CON-ni-sample-size](cards/design/CON-ni-sample-size.md) |
 | 不等分配 | unequal allocation | k:1 | [CON-unequal-allocation](cards/design/CON-unequal-allocation.md) |
 | 分层随机化 / 过度分层 | stratified randomization / over-stratification | | [CON-stratified-randomization](cards/design/CON-stratified-randomization.md) |
+| 按随机化方式分析 † | analyze as you randomize / analyze as randomized | | [CON-stratified-randomization](cards/design/CON-stratified-randomization.md) |
 | 最小化法 | minimization | | [CON-stratified-randomization](cards/design/CON-stratified-randomization.md) |
 | 预后因素 / 预测因素 | prognostic / predictive factor | | [CON-prognostic-factor](cards/design/CON-prognostic-factor.md) |
 | 富集设计 | enrichment design † | | [CON-prognostic-factor](cards/design/CON-prognostic-factor.md) |
