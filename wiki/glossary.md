@@ -226,7 +226,12 @@ title: 中英术语对照
 
 | 中文 | English | 缩写 | 主卡 |
 |---|---|---|---|
-| 意向性治疗 / 全分析集 † | intention-to-treat / full analysis set | ITT / FAS | [CON-null-hypothesis](cards/inference/CON-null-hypothesis.md) |
+| 意向性治疗 | intention-to-treat | ITT | [CON-analysis-sets](cards/estimand/CON-analysis-sets.md) |
+| 全分析集 | full analysis set | FAS | [CON-analysis-sets](cards/estimand/CON-analysis-sets.md) |
+| 修正的意向性治疗 | modified intention-to-treat | mITT | [CON-analysis-sets](cards/estimand/CON-analysis-sets.md) |
+| 符合方案集 | per-protocol set | PP | [CON-analysis-sets](cards/estimand/CON-analysis-sets.md) |
+| 安全性集 | safety set † | | [CON-analysis-sets](cards/estimand/CON-analysis-sets.md) |
+| 按随机分组 / 按实际治疗 † | as randomized / as treated | | [CON-analysis-sets](cards/estimand/CON-analysis-sets.md) |
 
 ## 安全性
 

@@ -2,10 +2,10 @@
 id: CON-cdisc-variable-naming
 title: "ADaM / SDTM 变量命名规则：把变量名拆成零件（CDISC Variable Naming Conventions）"
 categories: [cdisc, adam, sdtm, variable-naming, adsl, adae, adlb, adtte, bds, define-xml, statistical-programming]
-related: [CON-survival-analysis-overview, CON-censoring, CON-reference-date-study-day, CON-meddra-hierarchy, CON-ae-severity-asev, CON-ae-causality-arel, CON-sae-criteria, CON-sdtm-epoch, CON-partial-date-imputation, CON-locf-nocb]
+related: [CON-survival-analysis-overview, CON-censoring, CON-reference-date-study-day, CON-meddra-hierarchy, CON-ae-severity-asev, CON-ae-causality-arel, CON-sae-criteria, CON-sdtm-epoch, CON-partial-date-imputation, CON-locf-nocb, CON-analysis-sets]
 sources: ["Claude 对话（inbox: CDISC_1.md）", "Claude 对话（inbox: AEREL.md）"]
 status: draft
-updated: 2026-11-25
+updated: 2026-12-08
 ---
 
 > 出处待补：本卡内容来自 Claude 对话（inbox: CDISC_1.md），属 AI 生成内容，未引用原始文献。需对照 CDISC SDTMIG、ADaMIG（含 ADaM OCCDS、ADTTE 规范）核实；具体项目以 define.xml 为准。

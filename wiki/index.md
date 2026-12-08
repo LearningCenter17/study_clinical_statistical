@@ -16,6 +16,7 @@ title: 知识库索引
 - [CON-estimand](cards/estimand/CON-estimand.md) — 估计目标的五个属性与伴发事件的五种策略
 - [CON-rescue-medication](cards/estimand/CON-rescue-medication.md) — 救援药物的定义、典型例子及在 SDTM CM / ADaM 中的落地
 - [GOT-ice-reason-collection](cards/estimand/GOT-ice-reason-collection.md) — 停药原因收集含糊会让按原因分配 ICE 策略落不了地
+- [CON-analysis-sets](cards/estimand/CON-analysis-sets.md) — 分析集：ITT（所有随机化、as randomized）、mITT（预定义剔除，无统一定义、剔除与治疗有关时引入偏倚）、PP、FAS（ICH E9，常即某种 mITT）对比；E9(R1) 先定 estimand 再定分析集；ADSL 人群标志（ITTFL / FASFL / MITTFL / PPROTFL / SAFFL）与安全性集按实际治疗（TRT01A）分组
 - [REF-ICH-E9R1](cards/regulatory/REF-ICH-E9R1.md) — ICH E9(R1) estimand 与敏感性分析（同时支撑第 6 章）
 
 ## 2. 统计推断核心概念

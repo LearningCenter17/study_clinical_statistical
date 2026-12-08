@@ -2,10 +2,10 @@
 id: CON-sensitivity-analysis
 title: "敏感性分析与补充分析（Sensitivity Analysis vs Supplementary Analysis）"
 categories: [sensitivity-analysis, supplementary-analysis, estimand, ich-e9r1, missing-data, tipping-point, reference-based-mi, pattern-mixture-model]
-related: [CON-estimand, CON-missing-data, MTH-MMRM, REF-ICH-E9R1, CON-confirmatory-methods-overview, CON-stratified-randomization, CON-survival-analysis-overview, CON-censoring, MTH-stratified-logrank]
+related: [CON-estimand, CON-missing-data, MTH-MMRM, REF-ICH-E9R1, CON-confirmatory-methods-overview, CON-stratified-randomization, CON-survival-analysis-overview, CON-censoring, MTH-stratified-logrank, CON-analysis-sets]
 sources: ["Claude 对话（inbox: sensitivity_analysis1.md）", "Claude 对话（inbox: hypothetical_vs_completers.md）"]
 status: draft
-updated: 2026-11-19
+updated: 2026-12-08
 ---
 
 > 出处待补：本卡内容来自 Claude 对话（inbox: sensitivity_analysis1.md；"各方法说明"一节随整理从 CON-missing-data 移入，部分来自 hypothetical_vs_completers.md），属 AI 生成内容，未引用原始文献，需对照 ICH E9(R1) 原文（sensitivity / supplementary analysis 相关章节）核实。
@@ -58,6 +58,9 @@ Sensitivity analysis（敏感性分析）：**换几种不同的假设，把主�
 ## 常见坑
 
 - **把 per-protocol 分析叫"敏感性分析"**：很常见，但按 E9(R1) 的定义，它回答的是另一个问题，严格来说属于补充分析。完成者分析同理（见 [CON-estimand](../estimand/CON-estimand.md) 中"hypothetical ≠ 完成者分析"）。
+
+> ⚠ 存在分歧：[CON-analysis-sets](../estimand/CON-analysis-sets.md#对比) 的对比表（来源 ITT_MITT.md）把 PP 的典型用途写作"敏感性分析"，与本条"严格来说属于补充分析"不一致。待 Li 裁定。
+
 - 敏感性分析不是为了得到更好看的结果，而是诚实地检验"如果我的假设错了，结论会怎样"。
 
 > 补充（Claude）：读 SAP / TLF shell 时，可检查每个标为 sensitivity 的分析是否确实对应主 estimand；对应不上的应归入 supplementary。TLF 标题中两者的标注方式待建 TLF- 卡片时补充。
@@ -69,6 +72,7 @@ Sensitivity analysis（敏感性分析）：**换几种不同的假设，把主�
 - [MTH-MMRM](../methods/continuous/MTH-MMRM.md)
 - [REF-ICH-E9R1](../regulatory/REF-ICH-E9R1.md)
 - [CON-censoring](../methods/tte/CON-censoring.md)：删失原因与非信息性删失
+- [CON-analysis-sets](../estimand/CON-analysis-sets.md)：ITT / mITT / FAS / PP 分析集
 
 ## 出处
 
