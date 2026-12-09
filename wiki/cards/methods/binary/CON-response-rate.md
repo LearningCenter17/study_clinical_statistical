@@ -2,10 +2,10 @@
 id: CON-response-rate
 title: "应答、应答概率与应答率（Response, Response Probability, Response Rate）"
 categories: [binary-endpoint, response, response-rate, responder, orr, binomial, estimation, confidence-interval, adam, adrs, asas40]
-related: [CON-distribution-family, CON-confidence-interval, CON-ordinal-data, MTH-CMH, CON-test-statistic, CON-confirmatory-methods-overview, CON-estimand, CON-test-selection, CON-sample-size-power, CON-unequal-allocation, MTH-ci-construction, CON-credible-interval, MTH-chi-square, CON-odds-ratio, CON-simon-two-stage, CON-non-comparative-design]
-sources: ["Claude 对话（inbox: response_rate.md）", "Claude 对话（inbox: response_rate_recist_correction.md）", "Claude 对话（inbox: calculcate_sample_size.md）"]
+related: [CON-distribution-family, CON-confidence-interval, CON-ordinal-data, MTH-CMH, CON-test-statistic, CON-confirmatory-methods-overview, CON-estimand, CON-test-selection, CON-sample-size-power, CON-unequal-allocation, MTH-ci-construction, CON-credible-interval, MTH-chi-square, CON-odds-ratio, CON-simon-two-stage, CON-non-comparative-design, CON-orr]
+sources: ["Claude 对话（inbox: response_rate.md）", "Claude 对话（inbox: response_rate_recist_correction.md）", "Claude 对话（inbox: calculcate_sample_size.md）", "Claude 对话（inbox: ORR.md）"]
 status: draft
-updated: 2026-11-18
+updated: 2026-12-09
 ---
 
 > 出处待补：本卡内容来自 Claude 对话（inbox: response_rate.md、response_rate_recist_correction.md、calculcate_sample_size.md），属 AI 生成内容，未引用原始文献。示例 CI 已由 Claude 在 R 4.5.2 中复核（见下文）。
@@ -44,6 +44,15 @@ PR 要**同时**满足三个条件：
 非靶病灶明确进展，或出现新病灶时，即使靶病灶缩小了 50%，这次评估的总体结果也是 **PD**。
 
 **CR** 更严格：所有靶病灶和非靶病灶全部消失，病理淋巴结短径 < 10 mm，并且没有新病灶。
+
+SD 和 PD（来源：ORR.md）：
+
+- **SD（Stable Disease，疾病稳定）**：既没达到 PR，也没达到 PD。
+- **PD（Progressive Disease，疾病进展）**：靶病灶直径总和比最低值（nadir）增加 ≥ 20%，并且绝对值增加 ≥ 5 mm；或者出现新病灶。
+
+> 注（2026-12-09）：ORR.md 对 CR 的写法是"所有靶病灶消失，病理淋巴结短径 < 10 mm"，只讲了靶病灶层面；对 PR 只写了"靶病灶直径总和比基线减少 ≥ 30%"。总体评估还要看非靶病灶和新病灶，以上面的三个条件为准。PD 的 nadir 规则待 Li 对照 RECIST 1.1 原文核实。
+
+ORR 的计算、BOR 推导规则、TLF 呈现和相关终点（DCR、DoR、CBR）见 [CON-orr](CON-orr.md)。
 
 ### 确认（confirmation）
 
@@ -150,10 +159,12 @@ PARAMCD 的名称各公司不同（如 `BESTRSP`、`CBESTRSP`），以项目的 
 - [CON-confidence-interval](../../inference/CON-confidence-interval.md)：CI 的解读
 - [CON-ordinal-data](../ordinal/CON-ordinal-data.md)：RECIST 应答等级是有序分类
 - [CON-confirmatory-methods-overview](../CON-confirmatory-methods-overview.md)：ORR 的 Clopper-Pearson CI
+- [CON-orr](CON-orr.md)：肿瘤 ORR 专卡（BOR 推导、数据流、TLF、DCR / DoR / CBR）
 
 ## 出处
 
 - Claude 对话（inbox: response_rate.md；AI 生成，原始出处待补）
 - Claude 对话（inbox: response_rate_recist_correction.md；AI 生成，原始出处待补）
 - Claude 对话（inbox: calculcate_sample_size.md；AI 生成，原始出处待补）
+- Claude 对话（inbox: ORR.md；AI 生成，原始出处待补）
 - 建议对照：RECIST 1.1（Eisenhauer et al., Eur J Cancer 2009）；CDISC ADaMIG 及 ADaM 肿瘤示例

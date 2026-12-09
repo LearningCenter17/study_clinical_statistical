@@ -2,7 +2,7 @@
 id: CON-ordinal-data
 title: "有序分类数据（Ordinal Data）"
 categories: [data-type, ordinal, categorical, ctcae, recist, mrs, cmh, wilcoxon, proportional-odds, ordinal-logistic, adam, avalc]
-related: [CON-test-selection, CON-parametric-vs-nonparametric, CON-confirmatory-methods-overview, MTH-MMRM, CON-covariate, MTH-CMH, MTH-proportional-odds-model, GOT-ordinal-or-direction, CON-response-rate, CON-ae-severity-asev]
+related: [CON-test-selection, CON-parametric-vs-nonparametric, CON-confirmatory-methods-overview, MTH-MMRM, CON-covariate, MTH-CMH, MTH-proportional-odds-model, GOT-ordinal-or-direction, CON-response-rate, CON-ae-severity-asev, CON-orr]
 sources: ["Claude 对话（inbox: ordinal_data.md）", "Claude 对话（inbox: ordinal_data_adam_correction.md）", "Claude 对话（inbox: cmh_statistics.md）"]
 status: draft
 updated: 2026-11-19

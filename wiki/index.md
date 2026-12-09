@@ -52,7 +52,7 @@ title: 知识库索引
 - [MTH-ci-construction](cards/inference/MTH-ci-construction.md) — CI 怎么构造：1.96 vs t 临界值（小样本用 1.96 覆盖率不足）；不同统计量的方法（均值用 t、比例用 Clopper-Pearson / Wilson / Newcombe、HR / OR 在 log 尺度用 z）及 HR 算例
 - [CON-credible-interval](cards/inference/CON-credible-interval.md) — 置信区间 vs 贝叶斯可信区间（CrI）：两派对"概率"的理解、先验与后验、27/60 应答率的两种区间（`binom.test` vs `qbeta`）、临床试验中何时用 CrI 及 CSR 的规范写法
 - [CON-ci-width](cards/inference/CON-ci-width.md) — CI 宽度由什么决定（SD、n、置信水平、分析方法、率的大小、事件数）；生存终点看事件数 SE(log HR) ≈ 2/√D；窄 CI ≠ 结论可靠（偏倚、临床意义）
-- [TLF-forest-plot](cards/methods/TLF-forest-plot.md) — 森林图怎么读：方块 = 点估计、横线 = 95% CI，碰到 HR = 1 竖虚线即跨 1（p > 0.05）；对数刻度使获益与有害对称显示；横线长 = 估计不精确；方块按权重 / 事件数缩放；ggplot2 画法
+- [TLF-forest-plot](cards/methods/TLF-forest-plot.md) — 森林图怎么读：方块 = 点估计、横线 = 95% CI，碰到 HR = 1 竖虚线即跨 1（p > 0.05）；对数刻度使获益与有害对称显示；横线长 = 估计不精确；方块按权重 / 事件数缩放；ggplot2 画法；亚组森林图的组成（亚组行、无效线 1 / 0、总体菱形、n / 事件数 / 交互 P 列）与读法（看是否围绕总体效应，不看单个亚组 CI 是否跨 1）
 - [GOT-skewed-small-sample](cards/methods/continuous/GOT-skewed-small-sample.md) — 小样本偏态（CRP 例子）：均值本身不可靠，Welch 也救不了；log 转换（几何均数比）或 Mann-Whitney；方法须预先指定
 
 待建：P 值的常见误解（2.4）、单侧 vs 双侧检验辨析（2.4）
@@ -69,6 +69,7 @@ title: 知识库索引
 ## 4. 二分类终点：CMH、logistic、率差置信区间
 
 - [CON-response-rate](cards/methods/binary/CON-response-rate.md) — 应答的定义与各领域标准（RECIST、ACR20、PASI 75）；应答概率 p（真值）vs 应答率 p̂（估计）、ORR 与 CI 示例；RECIST 1.1 判定 PR / CR 的三个条件与确认（confirmation）；抛硬币 / `rbinom` 类比；同样适用于 AE 发生率；中英术语（response rate、responder analysis）、ASAS40 定义；ADRS 参数（OVRLRESP / BOR / CBOR）与 ORR 算法
+- [CON-orr](cards/methods/binary/CON-orr.md) — 肿瘤 ORR = (CR + PR) / 分析人群；评估标准（RECIST 1.1、Lugano、iRECIST）；BOR 推导规则（确认、SD 最短持续时间、PD / 新治疗后截断、无基线后评估 = NE 仍在分母）；SDTM TU / TR / RS → ADTR → ADRS → ADSL；Clopper-Pearson、分层 CMH、率差 CI；BOR 疗效表、瀑布图、泳道图；DCR、DoR、CBR；与 ACR20 等非肿瘤 response rate 的区别
 - [CON-ordinal-data](cards/methods/ordinal/CON-ordinal-data.md) — 有序分类数据：能排序但不能做算术；临床例子（CTCAE、RECIST、mRS、CGI）；描述用 n (%)，比较用 CMH（row mean scores）/ Wilcoxon / proportional odds model；多级总分量表常当连续处理
 - [CON-odds-ratio](cards/methods/binary/CON-odds-ratio.md) — odds 与概率的换算；OR = 两组 odds 之比 = ad / bc（交叉乘积比）、怎么解读；与率差 RD、相对危险度 RR 的区别（80% vs 70%：RD 10%、RR 1.14、OR 1.71，OR ≠ "可能性是几倍"，罕见事件时 OR ≈ RR）；为什么常用 OR（logistic、对称性、CMH）；TLF 报告与 R / SAS 代码
 - [MTH-chi-square](cards/methods/binary/MTH-chi-square.md) — 卡方检验（Pearson χ²）：名字由来、独立性检验与拟合优度检验、2×2 表逐格手算 (O − E)² / E（χ² = 9.09，df = 1，p = 0.0026）、为什么要除以 E、R 复核与 Yates 校正
@@ -128,8 +129,9 @@ title: 知识库索引
 
 - [CON-dose-escalation-design](cards/design/CON-dose-escalation-design.md) — 一期剂量递增设计：MTD 与目标毒性率；3+3（规则）、CRM / BLRM / EWOC（模型）、BOIN（模型辅助，查表执行）对比；Project Optimus；一期其他统计分析与 R 包
 - [WF-pregnancy-reporting](cards/safety/WF-pregnancy-reporting.md) — 妊娠报告与随访：24 小时内填妊娠报告表、随访到妊娠结局、伴侣怀孕需单独知情同意；试验结束 / 锁库后改走药物警戒（安全数据库、快速报告、DSUR / PSUR），EDC 与 SDTM 中可能看不到；报告期（约 5 个半衰期，男性加约 90 天，生物制剂更长）与超出报告期的处理
+- [CON-subgroup-analysis](cards/methods/CON-subgroup-analysis.md) — 亚组分析问的是治疗效应在不同人群是否一致；treatment × subgroup 交互检验（logistic / Cox / ANCOVA 加交互项，LRT 或 Wald，df = k − 1）；定量 vs 定性交互；常见坑（功效低约需 4 倍样本、多重性 / 探索性、不比较亚组内 P 值、按分层因子定义的亚组要去掉该分层、切点预设、小亚组）；tern 函数与 `glm` + `anova(test = "LRT")`
 
-待建：亚组分析与森林图、计数终点的负二项回归（如呼吸领域急性加重率）、一期 PK 统计（NCA、剂量比例性 power model、浓度-QTc）
+待建：计数终点的负二项回归（如呼吸领域急性加重率）、一期 PK 统计（NCA、剂量比例性 power model、浓度-QTc）
 
 ## CDISC 数据标准
 

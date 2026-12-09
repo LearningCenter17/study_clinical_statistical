@@ -2,7 +2,7 @@
 id: CON-non-comparative-design
 title: "非比较性设计（Non-comparative Design）与 randomized non-comparative phase II"
 categories: [design, phase-2, non-comparative, randomization, single-arm, nominal-p-value, exploratory, multiplicity, tlf, footnote]
-related: [CON-simon-two-stage, CON-null-hypothesis, CON-type-I-II-error, CON-sample-size-power, MTH-stratified-logrank, CON-hazard-ratio, CON-confidence-interval, CON-response-rate, CON-p-value]
+related: [CON-simon-two-stage, CON-null-hypothesis, CON-type-I-II-error, CON-sample-size-power, MTH-stratified-logrank, CON-hazard-ratio, CON-confidence-interval, CON-response-rate, CON-p-value, CON-orr]
 sources: ["Claude 对话（inbox: non-comparative.md）"]
 status: draft
 updated: 2026-12-09

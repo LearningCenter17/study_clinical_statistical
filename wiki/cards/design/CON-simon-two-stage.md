@@ -2,7 +2,7 @@
 id: CON-simon-two-stage
 title: "Simon 两阶段设计（Simon's Two-Stage Design）"
 categories: [phase-2, simon, two-stage, single-arm, futility, optimal-design, minimax-design, binomial, sample-size]
-related: [CON-sample-size-power, CON-dose-escalation-design, CON-response-rate, CON-type-I-II-error, CON-distribution-family, CON-non-comparative-design]
+related: [CON-sample-size-power, CON-dose-escalation-design, CON-response-rate, CON-type-I-II-error, CON-distribution-family, CON-non-comparative-design, CON-orr]
 sources: ["inbox: Simon.md"]
 status: draft
 updated: 2026-12-09

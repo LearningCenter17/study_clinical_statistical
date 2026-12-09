@@ -54,6 +54,11 @@ title: 中英术语对照
 | 效应量 | effect size | | [CON-sample-size-power](cards/design/CON-sample-size-power.md) |
 | 置信区间 | confidence interval | CI | [CON-confidence-interval](cards/inference/CON-confidence-interval.md) |
 | 森林图 | forest plot | | [TLF-forest-plot](cards/methods/TLF-forest-plot.md) |
+| 亚组森林图 | subgroup forest plot | | [TLF-forest-plot](cards/methods/TLF-forest-plot.md) |
+| 亚组分析 | subgroup analysis | | [CON-subgroup-analysis](cards/methods/CON-subgroup-analysis.md) |
+| 治疗 × 亚组交互作用检验 | treatment-by-subgroup interaction test | | [CON-subgroup-analysis](cards/methods/CON-subgroup-analysis.md) |
+| 似然比检验 † | likelihood ratio test | LRT | [CON-subgroup-analysis](cards/methods/CON-subgroup-analysis.md) |
+| 无效线 † | line of no effect | | [TLF-forest-plot](cards/methods/TLF-forest-plot.md) |
 | 点估计 | point estimate † | | [CON-confidence-interval](cards/inference/CON-confidence-interval.md) |
 | 覆盖率 | coverage | | [CON-confidence-interval](cards/inference/CON-confidence-interval.md) |
 | 可信区间 | credible interval | CrI | [CON-credible-interval](cards/inference/CON-credible-interval.md) |
@@ -101,6 +106,19 @@ title: 中英术语对照
 | 应答概率 / 应答率 | response probability / response rate | p / p̂ | [CON-response-rate](cards/methods/binary/CON-response-rate.md) |
 | 客观缓解率 | objective response rate | ORR | [CON-response-rate](cards/methods/binary/CON-response-rate.md) |
 | 最佳总体应答 | best overall response | BOR | [CON-response-rate](cards/methods/binary/CON-response-rate.md) |
+| 时间点疗效 † | timepoint response | | [CON-orr](cards/methods/binary/CON-orr.md) |
+| 完全缓解 | complete response | CR | [CON-response-rate](cards/methods/binary/CON-response-rate.md) |
+| 部分缓解 | partial response | PR | [CON-response-rate](cards/methods/binary/CON-response-rate.md) |
+| 疾病稳定 | stable disease | SD | [CON-orr](cards/methods/binary/CON-orr.md) |
+| 疾病进展 | progressive disease | PD | [CON-orr](cards/methods/binary/CON-orr.md) |
+| 最低值（病灶直径总和） | nadir | | [CON-orr](cards/methods/binary/CON-orr.md) |
+| 疾病控制率 | disease control rate | DCR | [CON-orr](cards/methods/binary/CON-orr.md) |
+| 缓解持续时间 | duration of response | DoR | [CON-orr](cards/methods/binary/CON-orr.md) |
+| 临床获益率 | clinical benefit rate | CBR | [CON-orr](cards/methods/binary/CON-orr.md) |
+| 瀑布图 | waterfall plot | | [CON-orr](cards/methods/binary/CON-orr.md) |
+| 泳道图 | swimmer plot | | [CON-orr](cards/methods/binary/CON-orr.md) |
+| 免疫治疗实体瘤疗效评价标准 † | immune RECIST | iRECIST | [CON-orr](cards/methods/binary/CON-orr.md) |
+| Lugano 淋巴瘤疗效评价标准 † | Lugano classification | | [CON-orr](cards/methods/binary/CON-orr.md) |
 | 确认 | confirmation | | [CON-response-rate](cards/methods/binary/CON-response-rate.md) |
 | 应答者分析 | responder analysis | | [CON-response-rate](cards/methods/binary/CON-response-rate.md) |
 | 卡方检验 | chi-square test / Pearson's chi-squared test | χ² | [MTH-chi-square](cards/methods/binary/MTH-chi-square.md) |
