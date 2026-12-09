@@ -2,10 +2,10 @@
 id: CON-simon-two-stage
 title: "Simon 两阶段设计（Simon's Two-Stage Design）"
 categories: [phase-2, simon, two-stage, single-arm, futility, optimal-design, minimax-design, binomial, sample-size]
-related: [CON-sample-size-power, CON-dose-escalation-design, CON-response-rate, CON-type-I-II-error, CON-distribution-family]
+related: [CON-sample-size-power, CON-dose-escalation-design, CON-response-rate, CON-type-I-II-error, CON-distribution-family, CON-non-comparative-design]
 sources: ["inbox: Simon.md"]
 status: draft
-updated: 2026-12-07
+updated: 2026-12-09
 ---
 
 > 出处待补：本卡内容来自 inbox: Simon.md，属 AI 生成内容，未引用原始文献（Simon 1989 原文待补）。材料以 TASKIN 试验（XB2001 组）为例，方案原文也待补。
@@ -51,7 +51,7 @@ Phase II 的目的是筛药：这个药值不值得继续做大规模的 Phase I
 
 - 只能"因无效提前停"，不会"因有效提前停"，因为 Phase II 的目的是筛掉没用的药。
 - 本质上是**单臂**设计，只看一组人的有效率，跟一个固定的历史数值（p₀）比较。
-- TASKIN 虽然有对照组，但 Simon 设计只用在 XB2001 组上。对照组的作用是核对 p₀ = 55% 这个假设在当前人群里准不准，不做正式的组间比较。所以方案称它为"非比较性"随机试验。
+- TASKIN 虽然有对照组，但 Simon 设计只用在 XB2001 组上。对照组的作用是核对 p₀ = 55% 这个假设在当前人群里准不准，不做正式的组间比较。所以方案称它为"非比较性"随机试验。非比较性设计的一般含义、组间 HR / p 值为何只作参考及 TLF 脚注写法见 [CON-non-comparative-design](CON-non-comparative-design.md)。
 
 ## 相关卡片
 
@@ -59,6 +59,7 @@ Phase II 的目的是筛药：这个药值不值得继续做大规模的 Phase I
 - [CON-dose-escalation-design](CON-dose-escalation-design.md)：Phase I 的剂量递增设计，Simon 设计通常接在其后的 Phase II
 - [CON-response-rate](../methods/binary/CON-response-rate.md)：单臂试验中的应答率终点及其 CI
 - [CON-type-I-II-error](../inference/CON-type-I-II-error.md)：α、β 与 power
+- [CON-non-comparative-design](CON-non-comparative-design.md)：randomized non-comparative phase II
 
 ## 出处
 

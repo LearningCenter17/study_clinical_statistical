@@ -89,6 +89,8 @@ title: 知识库索引
 - [CON-hazard-ratio](cards/methods/tte/CON-hazard-ratio.md) — HR 的含义（瞬时速率之比）、HR = 1 作为 H₀；为什么在 log 尺度分析；CI 与 Wald P 值算例、CI 不对称及 TLF QC（log 尺度等距、四舍五入导致的偏差、用全精度 β / SE 反算比对）；报告怎么读、HR ≠ 事件人数比例；R `summary(coxph)` 输出列对照
 - [CON-logrank-vs-cox](cards/methods/tte/CON-logrank-vs-cox.md) — log-rank（曲线相同、给 P 值）与 Cox（HR = 1、给 HR 和 CI）的 H₀、分工、P 值与 CI 偶尔不一致的原因；SAS / R（分层 coxph、survdiff）代码
 - [MTH-stratified-logrank](cards/methods/tte/MTH-stratified-logrank.md) — 分层 log-rank：层内算 O − E 与方差再跨层加总（风险集按层构建）、公式；为什么分层（基线风险不同、analyze as you randomize，不分层偏保守）；各层效应方向不一致时正负相抵、层太多太小时效能下降；配套分层 Cox 估 HR；R `strata()`、SAS `strata … / group=`；分层与不分层结果的比较
+- [CON-hr-non-collapsibility](cards/methods/tte/CON-hr-non-collapsibility.md) — HR 的不可压缩性：分层（条件）与不分层（边际）HR 估计的是不同的量，不是混杂；高风险者先出局使不分层 HR 被冲淡向 1（层内 0.6 → 约 0.65～0.69）；两者是不同 estimand；对效能、主分析预先规定、跨研究 / meta 比较的影响；偏离程度取决于分层因素的预后作用
+- [WF-stratified-cox-data](cards/methods/tte/WF-stratified-cox-data.md) — 分层 Cox 的数据准备：4 类变量（AVAL、CNSR、TRT01P / TRT01A、分层因素）及人群标志、PARAMCD、协变量；ADTTE + ADSL 组装与 `coxph` 代码；拟合前检查：分层因素用 IRT 值还是 CRF 值（误分层、STRATxR / STRATxV、不一致 listing）、AVAL 与起点 / 删失规则一致、各层各组事件数与合并层、ties（R efron vs SAS breslow）
 
 待建：KM 置信区间（Greenwood 方差、log / log-log 变换）、RMST 实现、竞争风险、Cox 模型细节（分层、协变量、ties）、比例风险假设检验方法
 
@@ -116,6 +118,7 @@ title: 知识库索引
 - [CON-stratified-randomization](cards/design/CON-stratified-randomization.md) — 分层随机化不增加样本量（样本量为合并后的整体比较而算）；分层什么时候真正有用（大样本下大不均衡本就罕见；小样本、亚组、analyze as randomized、提高精确度）；过度分层的三个真正问题（不完整区组致均衡变差、稀疏单元格、误分层）；限制层数、合并类别、minimization、协变量调整；总层数 ≪ N / 区组大小；亚组须单独证明疗效时才加人
 - [CON-prognostic-factor](cards/design/CON-prognostic-factor.md) — 预后因素（不论治疗都影响结局的基线特征）的例子与判断依据；强预后因素为何要分层（分期不均衡扭曲疗效的例子）；预后因素 vs 预测因素（HER2）及各自在设计中的用途
 - [CON-simon-two-stage](cards/design/CON-simon-two-stage.md) — Simon 两阶段设计（Phase II 单臂）：第一阶段有效人数 ≤ r₁ 即因无效停止，总有效人数 > r 才宣布有效；由 p₀、p₁、α、β 经二项分布搜索 (n₁, r₁, n, r)；optimal（H₀ 下期望样本量最小）vs minimax（n 最小）；只因无效停、不因有效停；TASKIN 例子中对照组只用于核对 p₀
+- [CON-non-comparative-design](cards/design/CON-non-comparative-design.md) — 非比较性设计：有多组甚至随机分组，但每组单独与预设标准比较（如 H₀: ORR ≤ 20%）；与比较性设计对比；randomized non-comparative phase II 中随机化的作用（减少选择偏倚、同期参照）；组间 HR / p 值为何只是名义的、探索性的；TLF 脚注写法、不做多重性校正、不用 "significant"
 
 待建：事件数换算成总人数（入组 / 随访 / 脱落假设）、非劣效界值 Δ 的确定、期中分析与 alpha spending（O'Brien-Fleming、Pocock、Lan-DeMets）
 

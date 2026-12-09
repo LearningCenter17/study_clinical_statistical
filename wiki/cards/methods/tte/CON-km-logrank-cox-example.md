@@ -2,7 +2,7 @@
 id: CON-km-logrank-cox-example
 title: "生存分析三件套串起来算：KM、log-rank、Cox 各答什么问题与 10 人算例（KM, Log-rank and Cox: A Worked Example）"
 categories: [survival, kaplan-meier, log-rank, cox, hazard-ratio, worked-example, tlf, median-survival]
-related: [CON-survival-analysis-overview, MTH-kaplan-meier, CON-logrank-vs-cox, CON-hazard-ratio, CON-censoring, CON-confidence-interval, MTH-stratified-logrank]
+related: [CON-survival-analysis-overview, MTH-kaplan-meier, CON-logrank-vs-cox, CON-hazard-ratio, CON-censoring, CON-confidence-interval, MTH-stratified-logrank, WF-stratified-cox-data]
 sources: ["Claude 对话（inbox: KM_log_rank_cox_1.md）", "Claude 对话（inbox: KM_log_rank_cox_2.md）"]
 status: draft
 updated: 2026-11-19

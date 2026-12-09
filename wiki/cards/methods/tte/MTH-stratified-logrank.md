@@ -2,10 +2,10 @@
 id: MTH-stratified-logrank
 title: "分层 log-rank 检验（Stratified Log-rank Test）"
 categories: [survival, log-rank, stratified-analysis, stratification, cox, analyze-as-randomized, sas, r, adtte]
-related: [CON-logrank-vs-cox, CON-stratified-randomization, CON-survival-analysis-overview, CON-km-logrank-cox-example, CON-hazard-ratio, MTH-CMH, CON-chi-square-distribution, CON-prognostic-factor, MTH-kaplan-meier, CON-sensitivity-analysis]
+related: [CON-logrank-vs-cox, CON-stratified-randomization, CON-survival-analysis-overview, CON-km-logrank-cox-example, CON-hazard-ratio, MTH-CMH, CON-chi-square-distribution, CON-prognostic-factor, MTH-kaplan-meier, CON-sensitivity-analysis, CON-hr-non-collapsibility, WF-stratified-cox-data, CON-non-comparative-design]
 sources: ["Claude 对话（inbox: KM_log_rank_stratification.md）"]
 status: draft
-updated: 2026-12-08
+updated: 2026-12-09
 ---
 
 > 出处待补：本卡内容来自 Claude 对话（inbox: KM_log_rank_stratification.md），属 AI 生成内容，未引用原始文献。公式需对照生存分析教材（如 Collett、Klein & Moeschberger）及 SAS PROC LIFETEST 文档核实。
@@ -86,6 +86,8 @@ run;
 
 两者结果接近，说明分层因素的影响不大或者在组间是平衡的。如果差异明显，说明分层因素和预后关系很强，这时应以 SAP 规定的那个为主分析，另一个通常作为敏感性分析报告（见 [CON-sensitivity-analysis](../../missing-data/CON-sensitivity-analysis.md)）。
 
+> 补充（Claude）：分层与不分层的 HR 本来就估计不同的量（条件 HR vs 边际 HR），即使分层因素在组间完全平衡，不分层的 HR 也会更接近 1，见 [CON-hr-non-collapsibility](CON-hr-non-collapsibility.md)。
+
 如果考虑取消分层，可以先把分层和不分层两种分析都跑一遍，比较 p 值、HR 和各层的事件分布，用这些结果判断分层到底贡献了多少。
 
 ## 相关卡片
@@ -94,6 +96,8 @@ run;
 - [CON-stratified-randomization](../../design/CON-stratified-randomization.md)：分层随机化、analyze as randomized、过度分层
 - [CON-survival-analysis-overview](CON-survival-analysis-overview.md)：生存分析导航
 - [MTH-CMH](../binary/MTH-CMH.md)：二分类终点的分层检验，同样是"层内比较、跨层加总"
+- [CON-hr-non-collapsibility](CON-hr-non-collapsibility.md)：分层与不分层 HR 为什么不同
+- [WF-stratified-cox-data](WF-stratified-cox-data.md)：分层 Cox 的数据准备与拟合前检查
 
 ## 出处
 

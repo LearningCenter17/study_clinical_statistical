@@ -2,10 +2,10 @@
 id: CON-hazard-ratio
 title: "风险比（Hazard Ratio, HR）"
 categories: [survival, hazard-ratio, cox, log-rank, null-hypothesis]
-related: [CON-null-hypothesis, CON-p-value, GOT-ni-hypothesis-direction, CON-logrank-vs-cox, CON-sample-size-power, CON-confidence-interval, CON-confirmatory-methods-overview, WF-sample-size-calc, MTH-ci-construction, CON-ci-width, CON-survival-analysis-overview, CON-regression, MTH-kaplan-meier, CON-reliability-engineering, CON-km-logrank-cox-example, MTH-stratified-logrank, TLF-forest-plot]
+related: [CON-null-hypothesis, CON-p-value, GOT-ni-hypothesis-direction, CON-logrank-vs-cox, CON-sample-size-power, CON-confidence-interval, CON-confirmatory-methods-overview, WF-sample-size-calc, MTH-ci-construction, CON-ci-width, CON-survival-analysis-overview, CON-regression, MTH-kaplan-meier, CON-reliability-engineering, CON-km-logrank-cox-example, MTH-stratified-logrank, TLF-forest-plot, CON-hr-non-collapsibility, WF-stratified-cox-data, CON-non-comparative-design]
 sources: ["Claude 对话（inbox: h0_hr.md）", "Claude 对话（inbox: logrank_vs_cox.md）", "Claude 对话（inbox: CI_HR.md）", "Claude 对话（inbox: CI_HR_rounding.md）"]
 status: draft
-updated: 2026-11-19
+updated: 2026-12-09
 ---
 
 > 出处待补：本卡内容来自 Claude 对话（inbox: h0_hr.md、CI_HR.md、CI_HR_rounding.md），属 AI 生成内容，未引用原始文献。
@@ -127,6 +127,7 @@ R `summary(coxph(...))` 输出列与本卡概念的对应：
 - [CON-logrank-vs-cox](CON-logrank-vs-cox.md)：log-rank 与 Cox 的分工
 - [CON-reliability-engineering](../../non-clinical/CON-reliability-engineering.md)：制造业的可靠性工程（生存分析的非临床应用）
 - [CON-km-logrank-cox-example](CON-km-logrank-cox-example.md)：小样本下 HR 点估计大、CI 宽的算例
+- [CON-hr-non-collapsibility](CON-hr-non-collapsibility.md)：HR 不可压缩，分层 / 不分层 HR 估计的是不同的量
 
 ## 出处
 
