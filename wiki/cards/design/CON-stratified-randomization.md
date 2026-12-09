@@ -2,10 +2,10 @@
 id: CON-stratified-randomization
 title: "分层随机化与过度分层（Stratified Randomization and Over-stratification）"
 categories: [design, randomization, stratification, stratified-randomization, over-stratification, block-randomization, minimization, sample-size, irt, subgroup]
-related: [CON-sample-size-power, CON-covariate, MTH-CMH, CON-logrank-vs-cox, CON-sensitivity-analysis, CON-prognostic-factor, CON-unequal-allocation, MTH-breslow-day, CON-survival-analysis-overview, MTH-stratified-logrank]
+related: [CON-sample-size-power, CON-covariate, MTH-CMH, CON-logrank-vs-cox, CON-sensitivity-analysis, CON-prognostic-factor, CON-unequal-allocation, MTH-breslow-day, CON-survival-analysis-overview, MTH-stratified-logrank, CON-hr-non-collapsibility, WF-stratified-cox-data]
 sources: ["Claude 对话（inbox: stratification_sample.md）", "Claude 对话（inbox: stratification_example_check.md）", "Claude 对话（inbox: stratification_imbalance_correction.md）"]
 status: draft
-updated: 2026-12-08
+updated: 2026-12-09
 ---
 
 > 出处待补：本卡内容来自 Claude 对话（inbox: stratification_sample.md、stratification_example_check.md、stratification_imbalance_correction.md），属 AI 生成内容，未引用原始文献。建议对照 ICH E9 第 2.3 节（随机化）、EMA *Guideline on adjustment for baseline covariates in clinical trials*（2015）。
@@ -90,6 +90,8 @@ updated: 2026-12-08
 分层因素越多，研究中心在 IRT 中**录错分层**的机会越多，后续需要做的敏感性分析也越多（敏感性分析见 [CON-sensitivity-analysis](../missing-data/CON-sensitivity-analysis.md)）。
 
 > 补充（Claude）：误分层时，分析常要决定用 IRT 记录的分层（随机化时实际用的）还是 eCRF 上的真实值，SAP 中通常预先规定主分析用哪个、另一个做敏感性分析。待 Li 核实。
+>
+> 更新（2026-12-09）：后续材料 Cox_strat.md 给出了同样的做法（主分析一般用 IRT 的值、CRF 的值做敏感性分析，以 SAP 为准），并建议 ADSL 同时保留两个值、做不一致 listing，见 [WF-stratified-cox-data](../methods/tte/WF-stratified-cox-data.md#1-分层因素用哪个来源的值)。
 
 ## 实际中怎么处理
 

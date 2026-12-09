@@ -2,10 +2,10 @@
 id: CON-logrank-vs-cox
 title: "log-rank 检验与 Cox 模型的分工（Log-rank Test vs Cox Model）"
 categories: [survival, log-rank, cox, hazard-ratio, proportional-hazards, sas]
-related: [CON-hazard-ratio, CON-null-hypothesis, CON-p-value, CON-test-statistic, CON-confirmatory-methods-overview, CON-confidence-interval, CON-stratified-randomization, WF-sample-size-calc, CON-ci-width, CON-sample-size-power, CON-survival-analysis-overview, MTH-kaplan-meier, CON-reliability-engineering, CON-km-logrank-cox-example, MTH-stratified-logrank]
+related: [CON-hazard-ratio, CON-null-hypothesis, CON-p-value, CON-test-statistic, CON-confirmatory-methods-overview, CON-confidence-interval, CON-stratified-randomization, WF-sample-size-calc, CON-ci-width, CON-sample-size-power, CON-survival-analysis-overview, MTH-kaplan-meier, CON-reliability-engineering, CON-km-logrank-cox-example, MTH-stratified-logrank, CON-hr-non-collapsibility, WF-stratified-cox-data]
 sources: ["Claude 对话（inbox: logrank_vs_cox.md）", "Claude 对话（inbox: CI_HR.md）", "Claude 对话（inbox: KM_log_rank_cox_1.md）"]
 status: draft
-updated: 2026-12-08
+updated: 2026-12-09
 ---
 
 > 出处待补：本卡内容来自 Claude 对话（inbox: logrank_vs_cox.md），属 AI 生成内容，未引用原始文献。需对照生存分析教材（如 Collett、Klein & Moeschberger）及 SAS PROC LIFETEST / PHREG 文档核实。
@@ -38,6 +38,8 @@ updated: 2026-12-08
 - 所以 log-rank p 值和 Cox HR 一般结论一致：p < 0.05 时，HR 的 95% CI 通常不包含 1。（来自 KM_log_rank_cox_1.md；10 人算例中 score 检验与 log-rank 因结点而略有差别，见 [CON-km-logrank-cox-example](CON-km-logrank-cox-example.md#第三步cox估计效应大小)。）
 
 > 补充（Claude）：SAS PROC PHREG 默认 `ties=BRESLOW`，SAP 中常指定 `ties=EFRON`；与 LIFETEST log-rank 数值的精确对应关系随 ties 方法而变。做 SAS 与 R 核对时，R `survival::coxph()` 默认是 Efron，`survdiff()` 给 log-rank。具体哪种 ties 方法下 score 检验与 log-rank 完全一致，**待 Li 对照 SAS 文档核实**。
+>
+> 更新（2026-12-09）：后续材料 Cox_strat.md 同样写道 R 默认 `efron`、SAS `PROC PHREG` 默认 `breslow`，双编程 QC 时要统一，见 [WF-stratified-cox-data](WF-stratified-cox-data.md#4-ties-的处理方法)。
 
 ## 临床试验中的常见做法
 

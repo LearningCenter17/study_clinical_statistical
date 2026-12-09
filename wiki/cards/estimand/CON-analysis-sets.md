@@ -2,7 +2,7 @@
 id: CON-analysis-sets
 title: "分析集：ITT、mITT、FAS、PP 与安全性集（Analysis Sets）"
 categories: [analysis-set, population, itt, mitt, fas, per-protocol, safety-set, as-randomized, as-treated, adsl, ich-e9, estimand, tlf, qc]
-related: [CON-estimand, REF-ICH-E9R1, CON-sensitivity-analysis, CON-null-hypothesis, CON-cdisc-variable-naming, GOT-ni-hypothesis-direction]
+related: [CON-estimand, REF-ICH-E9R1, CON-sensitivity-analysis, CON-null-hypothesis, CON-cdisc-variable-naming, GOT-ni-hypothesis-direction, WF-stratified-cox-data]
 sources: ["inbox: ITT_MITT.md"]
 status: draft
 updated: 2026-12-08

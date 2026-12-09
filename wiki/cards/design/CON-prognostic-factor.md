@@ -2,7 +2,7 @@
 id: CON-prognostic-factor
 title: "预后因素与预测因素（Prognostic vs Predictive Factor）"
 categories: [design, prognostic-factor, predictive-factor, stratification, covariate, baseline, enrichment, subgroup, biomarker]
-related: [CON-stratified-randomization, CON-covariate, CON-sample-size-power, MTH-stratified-logrank]
+related: [CON-stratified-randomization, CON-covariate, CON-sample-size-power, MTH-stratified-logrank, CON-hr-non-collapsibility]
 sources: ["Claude 对话（inbox: prognostic_factor.md）", "Claude 对话（inbox: stratification_imbalance_correction.md）"]
 status: draft
 updated: 2026-11-17

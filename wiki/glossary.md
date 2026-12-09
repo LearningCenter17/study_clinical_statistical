@@ -133,10 +133,15 @@ title: 中英术语对照
 | log-rank 检验 | log-rank test | | [CON-logrank-vs-cox](cards/methods/tte/CON-logrank-vs-cox.md) |
 | 分层 log-rank 检验 | stratified log-rank test † | | [MTH-stratified-logrank](cards/methods/tte/MTH-stratified-logrank.md) |
 | 分层 Cox 模型 | stratified Cox model † | | [MTH-stratified-logrank](cards/methods/tte/MTH-stratified-logrank.md) |
+| 不可压缩性 | non-collapsibility | | [CON-hr-non-collapsibility](cards/methods/tte/CON-hr-non-collapsibility.md) |
+| 边际 HR / 条件 HR | marginal / conditional hazard ratio † | | [CON-hr-non-collapsibility](cards/methods/tte/CON-hr-non-collapsibility.md) |
 | Cox 模型 | Cox proportional hazards model | | [CON-logrank-vs-cox](cards/methods/tte/CON-logrank-vs-cox.md) |
 | 删失 | censoring | CNSR | [CON-censoring](cards/methods/tte/CON-censoring.md) |
 | 似然 | likelihood | | [CON-survival-analysis-overview](cards/methods/tte/CON-survival-analysis-overview.md) |
 | 结点（事件时间相同） | tied event times | | [CON-logrank-vs-cox](cards/methods/tte/CON-logrank-vs-cox.md) |
+| 误分层 | mis-stratification | | [WF-stratified-cox-data](cards/methods/tte/WF-stratified-cox-data.md) |
+| 合并层 | pooling (of strata) † | | [WF-stratified-cox-data](cards/methods/tte/WF-stratified-cox-data.md) |
+| 交互式应答技术（随机化系统） † | interactive response technology | IRT | [WF-stratified-cox-data](cards/methods/tte/WF-stratified-cox-data.md) |
 | Kaplan-Meier 法 | Kaplan-Meier | KM | [MTH-kaplan-meier](cards/methods/tte/MTH-kaplan-meier.md) |
 | 生存分析 / 时间-事件分析 | survival analysis / time-to-event analysis | TTE | [CON-survival-analysis-overview](cards/methods/tte/CON-survival-analysis-overview.md) |
 | 生存函数 | survival function † | S(t) | [CON-survival-analysis-overview](cards/methods/tte/CON-survival-analysis-overview.md) |
