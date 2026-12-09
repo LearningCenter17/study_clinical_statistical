@@ -2,7 +2,7 @@
 id: MTH-stratified-logrank
 title: "分层 log-rank 检验（Stratified Log-rank Test）"
 categories: [survival, log-rank, stratified-analysis, stratification, cox, analyze-as-randomized, sas, r, adtte]
-related: [CON-logrank-vs-cox, CON-stratified-randomization, CON-survival-analysis-overview, CON-km-logrank-cox-example, CON-hazard-ratio, MTH-CMH, CON-chi-square-distribution, CON-prognostic-factor, MTH-kaplan-meier, CON-sensitivity-analysis, CON-hr-non-collapsibility, WF-stratified-cox-data]
+related: [CON-logrank-vs-cox, CON-stratified-randomization, CON-survival-analysis-overview, CON-km-logrank-cox-example, CON-hazard-ratio, MTH-CMH, CON-chi-square-distribution, CON-prognostic-factor, MTH-kaplan-meier, CON-sensitivity-analysis, CON-hr-non-collapsibility, WF-stratified-cox-data, CON-non-comparative-design]
 sources: ["Claude 对话（inbox: KM_log_rank_stratification.md）"]
 status: draft
 updated: 2026-12-09

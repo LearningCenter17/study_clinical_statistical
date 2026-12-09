@@ -224,6 +224,9 @@ title: 中英术语对照
 | 基于规则 / 基于模型 / 模型辅助的设计 | rule-based / model-based / model-assisted designs | 3+3 / CRM、BLRM / BOIN | [CON-dose-escalation-design](cards/design/CON-dose-escalation-design.md) |
 | 剂量扩展 | dose expansion | | [CON-dose-escalation-design](cards/design/CON-dose-escalation-design.md) |
 | Simon 两阶段设计 | Simon's two-stage design | | [CON-simon-two-stage](cards/design/CON-simon-two-stage.md) |
+| 非比较性设计 | non-comparative design | | [CON-non-comparative-design](cards/design/CON-non-comparative-design.md) |
+| 随机非比较性 II 期试验 † | randomized non-comparative phase II | | [CON-non-comparative-design](cards/design/CON-non-comparative-design.md) |
+| 名义 P 值 | nominal p-value | | [CON-non-comparative-design](cards/design/CON-non-comparative-design.md) |
 | 最优设计 / 极小极大设计 † | optimal design / minimax design | | [CON-simon-two-stage](cards/design/CON-simon-two-stage.md) |
 | 因无效提前停止 † | early stopping for futility | | [CON-simon-two-stage](cards/design/CON-simon-two-stage.md) |
 

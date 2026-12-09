@@ -2,7 +2,7 @@
 id: CON-hazard-ratio
 title: "风险比（Hazard Ratio, HR）"
 categories: [survival, hazard-ratio, cox, log-rank, null-hypothesis]
-related: [CON-null-hypothesis, CON-p-value, GOT-ni-hypothesis-direction, CON-logrank-vs-cox, CON-sample-size-power, CON-confidence-interval, CON-confirmatory-methods-overview, WF-sample-size-calc, MTH-ci-construction, CON-ci-width, CON-survival-analysis-overview, CON-regression, MTH-kaplan-meier, CON-reliability-engineering, CON-km-logrank-cox-example, MTH-stratified-logrank, TLF-forest-plot, CON-hr-non-collapsibility, WF-stratified-cox-data]
+related: [CON-null-hypothesis, CON-p-value, GOT-ni-hypothesis-direction, CON-logrank-vs-cox, CON-sample-size-power, CON-confidence-interval, CON-confirmatory-methods-overview, WF-sample-size-calc, MTH-ci-construction, CON-ci-width, CON-survival-analysis-overview, CON-regression, MTH-kaplan-meier, CON-reliability-engineering, CON-km-logrank-cox-example, MTH-stratified-logrank, TLF-forest-plot, CON-hr-non-collapsibility, WF-stratified-cox-data, CON-non-comparative-design]
 sources: ["Claude 对话（inbox: h0_hr.md）", "Claude 对话（inbox: logrank_vs_cox.md）", "Claude 对话（inbox: CI_HR.md）", "Claude 对话（inbox: CI_HR_rounding.md）"]
 status: draft
 updated: 2026-12-09
