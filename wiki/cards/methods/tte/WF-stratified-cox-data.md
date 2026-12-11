@@ -2,7 +2,7 @@
 id: WF-stratified-cox-data
 title: "分层 Cox 的数据准备与检查（Preparing Data for a Stratified Cox Model）"
 categories: [survival, cox, stratified-analysis, adtte, adsl, mis-stratification, irt, ties, efron, breslow, double-programming, qc, r]
-related: [MTH-stratified-logrank, CON-logrank-vs-cox, CON-hazard-ratio, CON-censoring, CON-survival-analysis-overview, CON-analysis-sets, CON-stratified-randomization, CON-cdisc-variable-naming, CON-hr-non-collapsibility, CON-km-logrank-cox-example]
+related: [MTH-stratified-logrank, CON-logrank-vs-cox, CON-hazard-ratio, CON-censoring, CON-survival-analysis-overview, CON-analysis-sets, CON-stratified-randomization, CON-cdisc-variable-naming, CON-hr-non-collapsibility, CON-km-logrank-cox-example, CON-confirmatory-methods-overview]
 sources: ["Claude 对话（inbox: Cox_strat.md）"]
 status: draft
 updated: 2026-12-09

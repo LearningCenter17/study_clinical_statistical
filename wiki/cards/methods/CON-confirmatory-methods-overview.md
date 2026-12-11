@@ -2,13 +2,13 @@
 id: CON-confirmatory-methods-overview
 title: "确证性试验最常用的统计方法总览（Common Methods in Confirmatory Trials）"
 categories: [overview, confirmatory-trial, ancova, mmrm, kaplan-meier, log-rank, cox, cmh, logistic, fisher-exact, chi-square, wilcoxon, negative-binomial, clopper-pearson, risk-difference, therapeutic-area, statistical-programming]
-related: [CON-test-selection, CON-covariate, MTH-MMRM, CON-logrank-vs-cox, CON-hazard-ratio, CON-parametric-vs-nonparametric, CON-missing-data, CON-sensitivity-analysis, MTH-t-test, CON-ordinal-data, MTH-CMH, MTH-proportional-odds-model, CON-response-rate, MTH-chi-square, CON-odds-ratio, CON-survival-analysis-overview, CON-regression, MTH-kaplan-meier]
-sources: ["Claude 对话（inbox: most_pop_stat_test.md）"]
+related: [CON-test-selection, CON-covariate, MTH-MMRM, CON-logrank-vs-cox, CON-hazard-ratio, CON-parametric-vs-nonparametric, CON-missing-data, CON-sensitivity-analysis, MTH-t-test, CON-ordinal-data, MTH-CMH, MTH-proportional-odds-model, CON-response-rate, MTH-chi-square, CON-odds-ratio, CON-survival-analysis-overview, CON-regression, MTH-kaplan-meier, MTH-GLMM, MTH-stratified-logrank, WF-stratified-cox-data]
+sources: ["Claude 对话（inbox: most_pop_stat_test.md）", "Claude 对话（inbox: stat_methods.md）"]
 status: draft
-updated: 2026-11-19
+updated: 2026-12-11
 ---
 
-> 出处待补：本卡内容来自 Claude 对话（inbox: most_pop_stat_test.md），属 AI 生成内容，未引用原始文献。**排序是按行业惯例给的大致印象，不是统计出来的排名**，不同治疗领域的侧重点会不一样。
+> 出处待补：本卡内容来自 Claude 对话（inbox: most_pop_stat_test.md；"终点类型 × 分析目的"一节来自 stat_methods.md），属 AI 生成内容，未引用原始文献。**排序是按行业惯例给的大致印象，不是统计出来的排名**，不同治疗领域的侧重点会不一样。
 
 本卡是**导航页**：列出注册试验里实际最常用的方法，并指向各章的详细卡片。教科书式的"怎么选检验"见 [CON-test-selection](../inference/CON-test-selection.md)。
 
@@ -33,6 +33,37 @@ updated: 2026-11-19
 - **Clopper-Pearson 精确置信区间**：单臂肿瘤试验 ORR 的标配。
 - **率差置信区间（Miettinen-Nurminen / Newcombe）**：用于非劣效试验、疫苗试验（第 4 章，待建）。
 - **t 检验**：教科书里最常见，但在注册试验的主分析中通常被 ANCOVA 取代（t 检验本身见 [MTH-t-test](continuous/MTH-t-test.md)）。
+
+## 终点类型 × 分析目的
+
+来源：stat_methods.md。方法可以按两个维度排成矩阵：**终点类型 × 分析目的**。
+
+| 终点类型 | 描述统计 | 两组比较 | 协变量 / 分层调整 | 重复测量 |
+|---|---|---|---|---|
+| 连续 | Mean、SD、median | t-test / Wilcoxon | ANCOVA | MMRM |
+| 二分类 | n (%) | Chi-square / Fisher | CMH、logistic | GEE / GLMM |
+| 有序 | 频数 | Wilcoxon | Proportional odds model | GLMM |
+| 计数 | 事件率（event rate） | Poisson | Negative binomial（with offset） | GEE |
+| 时间-事件 | KM median | Log-rank | Stratified Cox | Recurrent event models |
+
+各格对应的卡片：
+
+| 终点类型 | 卡片 |
+|---|---|
+| 连续 | [MTH-t-test](continuous/MTH-t-test.md)、[CON-parametric-vs-nonparametric](../inference/CON-parametric-vs-nonparametric.md)（Wilcoxon）、[CON-covariate](continuous/CON-covariate.md)（ANCOVA）、[MTH-MMRM](continuous/MTH-MMRM.md) |
+| 二分类 | [MTH-chi-square](binary/MTH-chi-square.md)、[CON-test-selection](../inference/CON-test-selection.md)（Fisher）、[MTH-CMH](binary/MTH-CMH.md)、logistic（待建）、[MTH-GLMM](MTH-GLMM.md)（GEE / GLMM） |
+| 有序 | [CON-ordinal-data](ordinal/CON-ordinal-data.md)、[MTH-proportional-odds-model](ordinal/MTH-proportional-odds-model.md)、[MTH-GLMM](MTH-GLMM.md) |
+| 计数 | 待建（`methods/count/`） |
+| 时间-事件 | [MTH-kaplan-meier](tte/MTH-kaplan-meier.md)、[CON-logrank-vs-cox](tte/CON-logrank-vs-cox.md)、[MTH-stratified-logrank](tte/MTH-stratified-logrank.md)、[WF-stratified-cox-data](tte/WF-stratified-cox-data.md)（分层 Cox） |
+
+> 补充（Claude）：
+>
+> - 材料是一段更长讨论的片段（开头是"Methods layer（how you calculate）"，原文像是在讲知识库分层），这里只收录了矩阵本身。
+> - 计数终点"两组比较"一格写的 Poisson，实际数据常有过度离散（overdispersion），所以上文"紧随其后"把负二项回归列为呼吸领域急性加重率的标准方法；offset 一般取随访时间的对数。
+> - 有序终点的"重复测量 GLMM"通常指累积 logit 混合模型（如 R `ordinal::clmm`）。
+> - 时间-事件的 "Recurrent event models" 指复发事件模型，如 Andersen-Gill、LWYY（Lin-Wei-Yang-Ying）、PWP 模型，本库尚无卡片。
+>
+> 待 Li 核实。
 
 ## 两个实际观察
 

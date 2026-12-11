@@ -145,6 +145,9 @@ title: 中英术语对照
 | 广义线性模型 | generalized linear model † | GLM | [MTH-GLMM](cards/methods/MTH-GLMM.md) |
 | 线性混合模型 | linear mixed model † | LMM | [MTH-GLMM](cards/methods/MTH-GLMM.md) |
 | 广义估计方程 † | generalized estimating equations † | GEE | [MTH-GLMM](cards/methods/MTH-GLMM.md) |
+| 过度离散 † | overdispersion | | [CON-confirmatory-methods-overview](cards/methods/CON-confirmatory-methods-overview.md) |
+| 偏移量 † | offset | | [CON-confirmatory-methods-overview](cards/methods/CON-confirmatory-methods-overview.md) |
+| 复发事件模型 † | recurrent event model | | [CON-confirmatory-methods-overview](cards/methods/CON-confirmatory-methods-overview.md) |
 | 固定效应 / 随机效应 | fixed effect / random effect † | | [MTH-GLMM](cards/methods/MTH-GLMM.md) |
 | 连接函数 | link function † | | [MTH-GLMM](cards/methods/MTH-GLMM.md) |
 | 条件效应（个体层面） / 边际效应（人群平均） | subject-specific / population-averaged effect | | [MTH-GLMM](cards/methods/MTH-GLMM.md) |

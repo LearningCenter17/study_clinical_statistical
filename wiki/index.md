@@ -39,7 +39,7 @@ title: 知识库索引
 
 - [CON-p-value](cards/inference/CON-p-value.md) — P 值的定义、四个必备要素、零分布的前提假设、非参数 / 置换 / 精确检验；计算四步、z 检验手算示例、标准化不是数学上必须的、怎么解读
 - [CON-test-selection](cards/inference/CON-test-selection.md) — t、ANOVA、卡方、Fisher、Mann-Whitney、Kruskal-Wallis 的适用条件、临床例子与 R 代码；怎么判断正态；怎么选见 [检验方法选择树](decision-tree.md)
-- [CON-confirmatory-methods-overview](cards/methods/CON-confirmatory-methods-overview.md) — 导航页：确证性试验最常用的十种方法（ANCOVA、MMRM、KM、log-rank、Cox、CMH、logistic、Fisher、卡方、Wilcoxon）、按治疗领域的分布、描述统计占 TLF 大头、SAS / R 对齐重点
+- [CON-confirmatory-methods-overview](cards/methods/CON-confirmatory-methods-overview.md) — 导航页：确证性试验最常用的十种方法（ANCOVA、MMRM、KM、log-rank、Cox、CMH、logistic、Fisher、卡方、Wilcoxon）、按治疗领域的分布、描述统计占 TLF 大头、SAS / R 对齐重点；终点类型（连续 / 二分类 / 有序 / 计数 / 时间-事件）× 分析目的（描述 / 两组比较 / 调整 / 重复测量）方法矩阵
 - [CON-continuity-correction](cards/inference/CON-continuity-correction.md) — 连续性校正：用连续分布近似离散计数时的"半格"修正（|O − E| − 0.5）；抛硬币例子（0.029 vs 0.057 vs 精确 0.0547）、2×2 表 Yates 校正、要不要用的争议（大样本不校正、小样本用 Fisher）；七个使用场景（卡方、CMH、两比率 z、比例 CI、McNemar 减 1、Wilcoxon、样本量 Fleiss）与不需要校正的方法
 - [CON-parametric-vs-nonparametric](cards/inference/CON-parametric-vs-nonparametric.md) — 参数方法（假设分布、比较参数）vs 非参数方法（基于秩次、分布无关）：优缺点、秩次为何对离群值稳健、对应关系、秩和检验中英术语对照（rank-sum vs signed-rank、R 的 W 即 U）、"非参数 ≠ 无假设"
 - [MTH-t-test](cards/methods/continuous/MTH-t-test.md) — t 检验 / t 值 / t 分布的区别、t 值 = 信噪比（SE 与 n、SD 的关系）、t 检验五步流程、怎么读 t 值、t 与 P 的对应（t 越大 P 越小、df 影响翻译、一一对应的条件）及报告写法 t(df) = …，P = …
