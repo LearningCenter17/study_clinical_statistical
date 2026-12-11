@@ -2,7 +2,7 @@
 id: CON-hr-non-collapsibility
 title: "HR 的不可压缩性：分层与不分层 HR 为什么不同（Non-collapsibility of the Hazard Ratio）"
 categories: [survival, hazard-ratio, cox, non-collapsibility, stratified-analysis, marginal-vs-conditional, estimand, sap, meta-analysis]
-related: [CON-hazard-ratio, MTH-stratified-logrank, CON-logrank-vs-cox, CON-estimand, CON-stratified-randomization, CON-prognostic-factor, CON-odds-ratio, CON-covariate, CON-sensitivity-analysis, WF-stratified-cox-data]
+related: [CON-hazard-ratio, MTH-stratified-logrank, CON-logrank-vs-cox, CON-estimand, CON-stratified-randomization, CON-prognostic-factor, CON-odds-ratio, CON-covariate, CON-sensitivity-analysis, WF-stratified-cox-data, MTH-GLMM]
 sources: ["Claude 对话（inbox: HR_2.md）"]
 status: draft
 updated: 2026-12-09

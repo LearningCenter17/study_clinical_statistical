@@ -141,6 +141,16 @@ title: 中英术语对照
 | 有序分类数据 | ordinal data | | [CON-ordinal-data](cards/methods/ordinal/CON-ordinal-data.md) |
 | 比例优势模型 / 有序 logistic 回归 | proportional odds model / ordinal logistic regression | PO | [MTH-proportional-odds-model](cards/methods/ordinal/MTH-proportional-odds-model.md) |
 | 比例优势假设 | proportional odds assumption | | [MTH-proportional-odds-model](cards/methods/ordinal/MTH-proportional-odds-model.md) |
+| 广义线性混合模型 | generalized linear mixed model | GLMM | [MTH-GLMM](cards/methods/MTH-GLMM.md) |
+| 广义线性模型 | generalized linear model † | GLM | [MTH-GLMM](cards/methods/MTH-GLMM.md) |
+| 线性混合模型 | linear mixed model † | LMM | [MTH-GLMM](cards/methods/MTH-GLMM.md) |
+| 广义估计方程 † | generalized estimating equations † | GEE | [MTH-GLMM](cards/methods/MTH-GLMM.md) |
+| 固定效应 / 随机效应 | fixed effect / random effect † | | [MTH-GLMM](cards/methods/MTH-GLMM.md) |
+| 连接函数 | link function † | | [MTH-GLMM](cards/methods/MTH-GLMM.md) |
+| 条件效应（个体层面） / 边际效应（人群平均） | subject-specific / population-averaged effect | | [MTH-GLMM](cards/methods/MTH-GLMM.md) |
+| 自适应高斯积分 | adaptive Gauss-Hermite quadrature † | AGQ | [MTH-GLMM](cards/methods/MTH-GLMM.md) |
+| 惩罚拟似然 † | penalized quasi-likelihood † | PQL | [MTH-GLMM](cards/methods/MTH-GLMM.md) |
+| 拉普拉斯近似 † | Laplace approximation | | [MTH-GLMM](cards/methods/MTH-GLMM.md) |
 
 ## 5. 生存分析
 
@@ -192,6 +202,8 @@ title: 中英术语对照
 | 总生存期 | overall survival † | OS | [CON-pfs-vs-os](cards/methods/tte/CON-pfs-vs-os.md) |
 | 无进展生存期 | progression-free survival † | PFS | [CON-pfs-vs-os](cards/methods/tte/CON-pfs-vs-os.md) |
 | 中位无进展生存期 | median progression-free survival † | mPFS | [CON-pfs-vs-os](cards/methods/tte/CON-pfs-vs-os.md) |
+| 进展后生存期 | post-progression survival † | PPS | [CON-pfs-vs-os](cards/methods/tte/CON-pfs-vs-os.md) |
+| 体能状态 | performance status † | PS | [CON-pfs-vs-os](cards/methods/tte/CON-pfs-vs-os.md) |
 | 后续治疗 | subsequent therapy | | [CON-pfs-vs-os](cards/methods/tte/CON-pfs-vs-os.md) |
 | 交叉治疗 | crossover | | [CON-pfs-vs-os](cards/methods/tte/CON-pfs-vs-os.md) |
 | 盲态独立中心评审 † | blinded independent central review † | BICR | [CON-pfs-vs-os](cards/methods/tte/CON-pfs-vs-os.md) |
