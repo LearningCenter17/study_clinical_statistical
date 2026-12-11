@@ -141,6 +141,16 @@ title: 中英术语对照
 | 有序分类数据 | ordinal data | | [CON-ordinal-data](cards/methods/ordinal/CON-ordinal-data.md) |
 | 比例优势模型 / 有序 logistic 回归 | proportional odds model / ordinal logistic regression | PO | [MTH-proportional-odds-model](cards/methods/ordinal/MTH-proportional-odds-model.md) |
 | 比例优势假设 | proportional odds assumption | | [MTH-proportional-odds-model](cards/methods/ordinal/MTH-proportional-odds-model.md) |
+| 广义线性混合模型 | generalized linear mixed model | GLMM | [MTH-GLMM](cards/methods/MTH-GLMM.md) |
+| 广义线性模型 | generalized linear model † | GLM | [MTH-GLMM](cards/methods/MTH-GLMM.md) |
+| 线性混合模型 | linear mixed model † | LMM | [MTH-GLMM](cards/methods/MTH-GLMM.md) |
+| 广义估计方程 † | generalized estimating equations † | GEE | [MTH-GLMM](cards/methods/MTH-GLMM.md) |
+| 固定效应 / 随机效应 | fixed effect / random effect † | | [MTH-GLMM](cards/methods/MTH-GLMM.md) |
+| 连接函数 | link function † | | [MTH-GLMM](cards/methods/MTH-GLMM.md) |
+| 条件效应（个体层面） / 边际效应（人群平均） | subject-specific / population-averaged effect | | [MTH-GLMM](cards/methods/MTH-GLMM.md) |
+| 自适应高斯积分 | adaptive Gauss-Hermite quadrature † | AGQ | [MTH-GLMM](cards/methods/MTH-GLMM.md) |
+| 惩罚拟似然 † | penalized quasi-likelihood † | PQL | [MTH-GLMM](cards/methods/MTH-GLMM.md) |
+| 拉普拉斯近似 † | Laplace approximation | | [MTH-GLMM](cards/methods/MTH-GLMM.md) |
 
 ## 5. 生存分析
 
@@ -192,6 +202,8 @@ title: 中英术语对照
 | 总生存期 | overall survival † | OS | [CON-pfs-vs-os](cards/methods/tte/CON-pfs-vs-os.md) |
 | 无进展生存期 | progression-free survival † | PFS | [CON-pfs-vs-os](cards/methods/tte/CON-pfs-vs-os.md) |
 | 中位无进展生存期 | median progression-free survival † | mPFS | [CON-pfs-vs-os](cards/methods/tte/CON-pfs-vs-os.md) |
+| 进展后生存期 | post-progression survival † | PPS | [CON-pfs-vs-os](cards/methods/tte/CON-pfs-vs-os.md) |
+| 体能状态 | performance status † | PS | [CON-pfs-vs-os](cards/methods/tte/CON-pfs-vs-os.md) |
 | 后续治疗 | subsequent therapy | | [CON-pfs-vs-os](cards/methods/tte/CON-pfs-vs-os.md) |
 | 交叉治疗 | crossover | | [CON-pfs-vs-os](cards/methods/tte/CON-pfs-vs-os.md) |
 | 盲态独立中心评审 † | blinded independent central review † | BICR | [CON-pfs-vs-os](cards/methods/tte/CON-pfs-vs-os.md) |
@@ -248,6 +260,12 @@ title: 中英术语对照
 | 基于规则 / 基于模型 / 模型辅助的设计 | rule-based / model-based / model-assisted designs | 3+3 / CRM、BLRM / BOIN | [CON-dose-escalation-design](cards/design/CON-dose-escalation-design.md) |
 | 剂量扩展 | dose expansion | | [CON-dose-escalation-design](cards/design/CON-dose-escalation-design.md) |
 | Simon 两阶段设计 | Simon's two-stage design | | [CON-simon-two-stage](cards/design/CON-simon-two-stage.md) |
+| 单臂试验 | single-arm trial † | | [CON-single-arm-oncology](cards/design/CON-single-arm-oncology.md) |
+| 历史对照 | historical control † | | [CON-single-arm-oncology](cards/design/CON-single-arm-oncology.md) |
+| 篮式试验 | basket trial | | [CON-single-arm-oncology](cards/design/CON-single-arm-oncology.md) |
+| 加速批准 | accelerated approval | | [CON-single-arm-oncology](cards/design/CON-single-arm-oncology.md) |
+| 替代终点 | surrogate endpoint † | | [CON-single-arm-oncology](cards/design/CON-single-arm-oncology.md) |
+| 验证性试验 | confirmatory trial † | | [CON-single-arm-oncology](cards/design/CON-single-arm-oncology.md) |
 | 非比较性设计 | non-comparative design | | [CON-non-comparative-design](cards/design/CON-non-comparative-design.md) |
 | 随机非比较性 II 期试验 † | randomized non-comparative phase II | | [CON-non-comparative-design](cards/design/CON-non-comparative-design.md) |
 | 名义 P 值 | nominal p-value | | [CON-non-comparative-design](cards/design/CON-non-comparative-design.md) |

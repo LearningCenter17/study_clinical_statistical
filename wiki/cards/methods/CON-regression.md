@@ -2,7 +2,7 @@
 id: CON-regression
 title: "回归是什么：系数、校正后的治疗效应与按结局分的回归家族（Regression）"
 categories: [overview, regression, linear-regression, logistic, cox, negative-binomial, poisson, glm, ols, covariate, regression-to-the-mean]
-related: [CON-covariate, MTH-MMRM, CON-odds-ratio, CON-hazard-ratio, CON-survival-analysis-overview, CON-confirmatory-methods-overview, CON-degrees-of-freedom]
+related: [CON-covariate, MTH-MMRM, CON-odds-ratio, CON-hazard-ratio, CON-survival-analysis-overview, CON-confirmatory-methods-overview, CON-degrees-of-freedom, MTH-GLMM]
 sources: ["Claude 对话（inbox: regression.md）"]
 status: draft
 updated: 2026-11-18

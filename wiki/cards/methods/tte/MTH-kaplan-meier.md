@@ -2,7 +2,7 @@
 id: MTH-kaplan-meier
 title: "Kaplan-Meier 估计与在险人数：闯关相乘、逐步手算（含并列死亡）、在险集规则、中位生存与 number at risk 表（Kaplan-Meier Estimator and Number at Risk）"
 categories: [survival, kaplan-meier, number-at-risk, censoring, risk-set, km-plot, tlf, tern, ggsurvfit, proc-lifetest, median-survival, greenwood, non-informative-censoring, tied-events]
-related: [CON-survival-analysis-overview, CON-logrank-vs-cox, CON-hazard-ratio, CON-ci-width, CON-confirmatory-methods-overview, CON-survival-analysis-non-clinical, CON-reliability-engineering, CON-censoring, CON-km-logrank-cox-example, MTH-stratified-logrank, CON-pfs-vs-os]
+related: [CON-survival-analysis-overview, CON-logrank-vs-cox, CON-hazard-ratio, CON-ci-width, CON-confirmatory-methods-overview, CON-survival-analysis-non-clinical, CON-reliability-engineering, CON-censoring, CON-km-logrank-cox-example, MTH-stratified-logrank, CON-pfs-vs-os, CON-single-arm-oncology]
 sources: ["Claude 对话（inbox: at_risk_event.md）", "Claude 对话（inbox: Kaplan–Meier_1.md）", "Claude 对话（inbox: KM_log_rank_cox_1.md）"]
 status: draft
 updated: 2026-11-19

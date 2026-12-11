@@ -2,7 +2,7 @@
 id: CON-ci-width
 title: "置信区间的宽度由什么决定（What Determines CI Width）"
 categories: [inference, confidence-interval, precision, standard-error, sample-size, event-count, survival, bias]
-related: [CON-confidence-interval, CON-covariate, CON-hazard-ratio, CON-logrank-vs-cox, WF-sample-size-calc, CON-unequal-allocation, CON-missing-data, CON-sample-size-power, CON-survival-analysis-overview, MTH-kaplan-meier]
+related: [CON-confidence-interval, CON-covariate, CON-hazard-ratio, CON-logrank-vs-cox, WF-sample-size-calc, CON-unequal-allocation, CON-missing-data, CON-sample-size-power, CON-survival-analysis-overview, MTH-kaplan-meier, CON-pfs-vs-os]
 sources: ["Claude 对话（inbox: CI_1.md）", "Claude 对话（inbox: CI_width.md）"]
 status: draft
 updated: 2026-11-19

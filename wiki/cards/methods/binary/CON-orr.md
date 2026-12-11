@@ -2,7 +2,7 @@
 id: CON-orr
 title: "客观缓解率（ORR, Objective Response Rate）"
 categories: [oncology, orr, bor, recist, binary-endpoint, response-rate, adam, adrs, adtr, dcr, dor, cbr, waterfall-plot, swimmer-plot]
-related: [CON-response-rate, CON-ordinal-data, MTH-ci-construction, MTH-CMH, CON-stratified-randomization, CON-analysis-sets, CON-simon-two-stage, CON-non-comparative-design, CON-survival-analysis-overview, CON-odds-ratio, CON-subgroup-analysis, CON-pfs-vs-os]
+related: [CON-response-rate, CON-ordinal-data, MTH-ci-construction, MTH-CMH, CON-stratified-randomization, CON-analysis-sets, CON-simon-two-stage, CON-non-comparative-design, CON-survival-analysis-overview, CON-odds-ratio, CON-subgroup-analysis, CON-pfs-vs-os, CON-single-arm-oncology]
 sources: ["Claude 对话（inbox: ORR.md）"]
 status: draft
 updated: 2026-12-09

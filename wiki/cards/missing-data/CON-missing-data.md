@@ -2,7 +2,7 @@
 id: CON-missing-data
 title: "缺失数据机制（Missing Data Mechanisms: MCAR / MAR / MNAR）"
 categories: [missing-data, estimand, sensitivity-analysis, hypothetical, treatment-policy, mcar, mar, mnar, retrieved-dropout]
-related: [CON-estimand, MTH-MMRM, REF-ICH-E9R1, GOT-ice-reason-collection, CON-sensitivity-analysis, CON-confirmatory-methods-overview, CON-confidence-interval, CON-ci-width, CON-rescue-medication, CON-locf-nocb]
+related: [CON-estimand, MTH-MMRM, REF-ICH-E9R1, GOT-ice-reason-collection, CON-sensitivity-analysis, CON-confirmatory-methods-overview, CON-confidence-interval, CON-ci-width, CON-rescue-medication, CON-locf-nocb, MTH-GLMM]
 sources: ["Claude 对话（inbox: hypothetical_vs_completers.md）", "Claude 对话（inbox: missing_1.md）", "Claude 对话（inbox: ae_discontinuation_mar_mnar.md）"]
 status: draft
 updated: 2026-11-25

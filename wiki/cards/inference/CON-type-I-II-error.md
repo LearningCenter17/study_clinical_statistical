@@ -2,7 +2,7 @@
 id: CON-type-I-II-error
 title: "第一类错误、第二类错误与检验效能（Type I / Type II Error and Power）"
 categories: [inference, type-i-error, type-ii-error, alpha, beta, power, sample-size, multiplicity, hypothesis-testing]
-related: [CON-null-hypothesis, CON-p-value, MTH-t-test, GOT-ni-hypothesis-direction, CON-test-statistic, CON-sample-size-power, GOT-ttest-student-vs-welch, CON-confidence-interval, CON-test-selection, CON-covariate, WF-sample-size-calc, MTH-breslow-day, CON-simon-two-stage, CON-non-comparative-design, CON-subgroup-analysis]
+related: [CON-null-hypothesis, CON-p-value, MTH-t-test, GOT-ni-hypothesis-direction, CON-test-statistic, CON-sample-size-power, GOT-ttest-student-vs-welch, CON-confidence-interval, CON-test-selection, CON-covariate, WF-sample-size-calc, MTH-breslow-day, CON-simon-two-stage, CON-non-comparative-design, CON-subgroup-analysis, CON-pfs-vs-os]
 sources: ["Claude 对话（inbox: type_I_error.md）", "Claude 对话（inbox: type_II_error.md）"]
 status: draft
 updated: 2026-11-18
