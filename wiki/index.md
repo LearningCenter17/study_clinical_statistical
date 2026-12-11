@@ -68,10 +68,15 @@ title: 知识库索引
 
 ## 4. 二分类终点：CMH、logistic、率差置信区间
 
+### 4.1 基本概念
+
 - [CON-response-rate](cards/methods/binary/CON-response-rate.md) — 应答的定义与各领域标准（RECIST、ACR20、PASI 75）；应答概率 p（真值）vs 应答率 p̂（估计）、ORR 与 CI 示例；RECIST 1.1 判定 PR / CR 的三个条件与确认（confirmation）；抛硬币 / `rbinom` 类比；同样适用于 AE 发生率；中英术语（response rate、responder analysis）、ASAS40 定义；ADRS 参数（OVRLRESP / BOR / CBOR）与 ORR 算法
 - [CON-orr](cards/methods/binary/CON-orr.md) — 肿瘤 ORR = (CR + PR) / 分析人群；评估标准（RECIST 1.1、Lugano、iRECIST）；BOR 推导规则（确认、SD 最短持续时间、PD / 新治疗后截断、无基线后评估 = NE 仍在分母）；SDTM TU / TR / RS → ADTR → ADRS → ADSL；Clopper-Pearson、分层 CMH、率差 CI；BOR 疗效表、瀑布图、泳道图；DCR、DoR、CBR；与 ACR20 等非肿瘤 response rate 的区别
 - [CON-ordinal-data](cards/methods/ordinal/CON-ordinal-data.md) — 有序分类数据：能排序但不能做算术；临床例子（CTCAE、RECIST、mRS、CGI）；描述用 n (%)，比较用 CMH（row mean scores）/ Wilcoxon / proportional odds model；多级总分量表常当连续处理
 - [CON-odds-ratio](cards/methods/binary/CON-odds-ratio.md) — odds 与概率的换算；OR = 两组 odds 之比 = ad / bc（交叉乘积比）、怎么解读；与率差 RD、相对危险度 RR 的区别（80% vs 70%：RD 10%、RR 1.14、OR 1.71，OR ≠ "可能性是几倍"，罕见事件时 OR ≈ RR）；为什么常用 OR（logistic、对称性、CMH）；TLF 报告与 R / SAS 代码
+
+### 4.2 检验方法
+
 - [MTH-chi-square](cards/methods/binary/MTH-chi-square.md) — 卡方检验（Pearson χ²）：名字由来、独立性检验与拟合优度检验、2×2 表逐格手算 (O − E)² / E（χ² = 9.09，df = 1，p = 0.0026）、为什么要除以 E、R 复核与 Yates 校正
 - [GOT-continuity-correction-r-vs-sas](cards/methods/binary/GOT-continuity-correction-r-vs-sas.md) — 双编程 P 值对不上：R 的 `chisq.test` / `mantelhaen.test` / `prop.test` / `mcnemar.test` / `wilcox.test` 默认校正，SAS PROC FREQ 大多不校正（CHISQ 两种都输出、CMH / AGREE / BINOMIAL / RISKDIFF 不校正），NPAR1WAY 例外；R 用 `correct = FALSE` 对齐
 - [MTH-CMH](cards/methods/binary/MTH-CMH.md) — 二分类：分层比较应答率的思路、辛普森悖论算例（不分层 OR 0.57 vs CMH 合并 OR 1.63）、各层效应一致的前提与 Breslow-Day、SAS / R 写法（`correct = FALSE`）；有序：PROC FREQ 的 CMH 三个统计量怎么选（Nonzero Correlation / Row Mean Scores / General Association）、`SCORES=` 选项（table、rank ≈ Kruskal-Wallis / Wilcoxon、modridit = van Elteren）、行列顺序与排序注意事项
