@@ -2,7 +2,7 @@
 id: CON-pfs-vs-os
 title: "PFS 与 OS：肿瘤试验的两个生存终点及 PFS 获益未转化为 OS（Progression-Free Survival vs Overall Survival）"
 categories: [oncology, survival, time-to-event, pfs, os, endpoint, kaplan-meier, censoring, informative-censoring, subsequent-therapy, crossover, bicr, pseudoprogression, recist, post-progression-survival, toxicity, power, benefit-risk]
-related: [CON-survival-analysis-overview, CON-censoring, MTH-kaplan-meier, CON-hazard-ratio, CON-orr, CON-estimand, CON-sensitivity-analysis, CON-ci-width, CON-type-I-II-error, CON-p-value]
+related: [CON-survival-analysis-overview, CON-censoring, MTH-kaplan-meier, CON-hazard-ratio, CON-orr, CON-estimand, CON-sensitivity-analysis, CON-ci-width, CON-type-I-II-error, CON-p-value, CON-single-arm-oncology]
 sources: ["Claude 对话（inbox: PFS.md）", "Claude 对话（inbox: PFS_OS.md）"]
 status: draft
 updated: 2026-12-11

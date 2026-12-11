@@ -122,6 +122,7 @@ title: 知识库索引
 - [CON-prognostic-factor](cards/design/CON-prognostic-factor.md) — 预后因素（不论治疗都影响结局的基线特征）的例子与判断依据；强预后因素为何要分层（分期不均衡扭曲疗效的例子）；预后因素 vs 预测因素（HER2）及各自在设计中的用途
 - [CON-simon-two-stage](cards/design/CON-simon-two-stage.md) — Simon 两阶段设计（Phase II 单臂）：第一阶段有效人数 ≤ r₁ 即因无效停止，总有效人数 > r 才宣布有效；由 p₀、p₁、α、β 经二项分布搜索 (n₁, r₁, n, r)；optimal（H₀ 下期望样本量最小）vs minimax（n 最小）；只因无效停、不因有效停；TASKIN 例子中对照组只用于核对 p₀
 - [CON-non-comparative-design](cards/design/CON-non-comparative-design.md) — 非比较性设计：有多组甚至随机分组，但每组单独与预设标准比较（如 H₀: ORR ≤ 20%）；与比较性设计对比；randomized non-comparative phase II 中随机化的作用（减少选择偏倚、同期参照）；组间 HR / p 值为何只是名义的、探索性的；TLF 脚注写法、不做多重性校正、不用 "significant"
+- [CON-single-arm-oncology](cards/design/CON-single-arm-oncology.md) — 肿瘤试验为什么常用单臂设计：肿瘤不会自发缩小（ORR vs 历史对照）、伦理、分子靶点人群小（篮式试验）、FDA 加速批准（ORR / DoR 替代终点）、Simon 两阶段；局限（历史对照偏倚、ORR ≠ OS、安全性无对照、PFS / OS 难解释）；监管收紧（Project FrontRunner、2023 指南草案、FDORA）；单臂 TLF（ORR + Clopper-Pearson、DoR KM、瀑布图 / 泳道图）
 
 待建：事件数换算成总人数（入组 / 随访 / 脱落假设）、非劣效界值 Δ 的确定、期中分析与 alpha spending（O'Brien-Fleming、Pocock、Lan-DeMets）
 

@@ -260,6 +260,12 @@ title: 中英术语对照
 | 基于规则 / 基于模型 / 模型辅助的设计 | rule-based / model-based / model-assisted designs | 3+3 / CRM、BLRM / BOIN | [CON-dose-escalation-design](cards/design/CON-dose-escalation-design.md) |
 | 剂量扩展 | dose expansion | | [CON-dose-escalation-design](cards/design/CON-dose-escalation-design.md) |
 | Simon 两阶段设计 | Simon's two-stage design | | [CON-simon-two-stage](cards/design/CON-simon-two-stage.md) |
+| 单臂试验 | single-arm trial † | | [CON-single-arm-oncology](cards/design/CON-single-arm-oncology.md) |
+| 历史对照 | historical control † | | [CON-single-arm-oncology](cards/design/CON-single-arm-oncology.md) |
+| 篮式试验 | basket trial | | [CON-single-arm-oncology](cards/design/CON-single-arm-oncology.md) |
+| 加速批准 | accelerated approval | | [CON-single-arm-oncology](cards/design/CON-single-arm-oncology.md) |
+| 替代终点 | surrogate endpoint † | | [CON-single-arm-oncology](cards/design/CON-single-arm-oncology.md) |
+| 验证性试验 | confirmatory trial † | | [CON-single-arm-oncology](cards/design/CON-single-arm-oncology.md) |
 | 非比较性设计 | non-comparative design | | [CON-non-comparative-design](cards/design/CON-non-comparative-design.md) |
 | 随机非比较性 II 期试验 † | randomized non-comparative phase II | | [CON-non-comparative-design](cards/design/CON-non-comparative-design.md) |
 | 名义 P 值 | nominal p-value | | [CON-non-comparative-design](cards/design/CON-non-comparative-design.md) |
