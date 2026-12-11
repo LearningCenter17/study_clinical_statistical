@@ -54,7 +54,9 @@ estimand 相关内容不单设前缀，按类型取前缀、放进 `estimand/` �
    2.3 检验方法的选择与计算；
    2.4 常见误区与结果解读（如 P 值的误解、单双侧辨析）
 3. 连续型终点：ANCOVA → MMRM
-4. 二分类终点：CMH、logistic、率差置信区间
+4. 二分类终点：CMH、logistic、率差置信区间。index 中再分两节：
+   4.1 基本概念（应答率、ORR、有序分类数据、OR）；
+   4.2 检验方法（卡方、CMH、Breslow-Day、GLMM、比例优势模型及相关的坑）
 5. 生存分析：KM、log-rank、Cox
 6. 缺失数据与敏感性分析
 7. 多重性
