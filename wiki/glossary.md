@@ -189,8 +189,14 @@ title: 中英术语对照
 | 加速失效时间模型 † | accelerated failure time model † | AFT | [CON-survival-analysis-non-clinical](cards/non-clinical/CON-survival-analysis-non-clinical.md) |
 | 留存曲线 | retention curve † |  | [CON-survival-analysis-non-clinical](cards/non-clinical/CON-survival-analysis-non-clinical.md) |
 | 时间-事件分析数据集 | ADaM time-to-event dataset † | ADTTE | [CON-survival-analysis-overview](cards/methods/tte/CON-survival-analysis-overview.md) |
-| 总生存期 | overall survival † | OS | [CON-survival-analysis-overview](cards/methods/tte/CON-survival-analysis-overview.md) |
-| 无进展生存期 | progression-free survival † | PFS | [CON-survival-analysis-overview](cards/methods/tte/CON-survival-analysis-overview.md) |
+| 总生存期 | overall survival † | OS | [CON-pfs-vs-os](cards/methods/tte/CON-pfs-vs-os.md) |
+| 无进展生存期 | progression-free survival † | PFS | [CON-pfs-vs-os](cards/methods/tte/CON-pfs-vs-os.md) |
+| 中位无进展生存期 | median progression-free survival † | mPFS | [CON-pfs-vs-os](cards/methods/tte/CON-pfs-vs-os.md) |
+| 后续治疗 | subsequent therapy | | [CON-pfs-vs-os](cards/methods/tte/CON-pfs-vs-os.md) |
+| 交叉治疗 | crossover | | [CON-pfs-vs-os](cards/methods/tte/CON-pfs-vs-os.md) |
+| 盲态独立中心评审 † | blinded independent central review † | BICR | [CON-pfs-vs-os](cards/methods/tte/CON-pfs-vs-os.md) |
+| 信息性删失 † | informative censoring | | [CON-pfs-vs-os](cards/methods/tte/CON-pfs-vs-os.md) |
+| 假性进展 | pseudoprogression | | [CON-pfs-vs-os](cards/methods/tte/CON-pfs-vs-os.md) |
 | 至首次不良事件时间 | time to first adverse event † | TTAE | [CON-survival-analysis-overview](cards/methods/tte/CON-survival-analysis-overview.md) |
 
 ## 6. 缺失数据与敏感性分析
