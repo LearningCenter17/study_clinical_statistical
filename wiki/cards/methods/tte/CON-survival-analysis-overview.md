@@ -2,10 +2,10 @@
 id: CON-survival-analysis-overview
 title: "生存分析概览：删失、核心函数、KM / log-rank / Cox 与 ADTTE（Survival Analysis Overview）"
 categories: [overview, survival, time-to-event, censoring, kaplan-meier, log-rank, cox, proportional-hazards, rmst, competing-risks, adtte, tern, statistical-programming]
-related: [CON-logrank-vs-cox, CON-hazard-ratio, CON-confirmatory-methods-overview, CON-estimand, CON-sensitivity-analysis, CON-stratified-randomization, CON-test-statistic, CON-ci-width, WF-sample-size-calc, CON-regression, MTH-kaplan-meier, CON-survival-analysis-non-clinical, CON-reliability-engineering, CON-censoring, CON-km-logrank-cox-example, CON-cdisc-variable-naming, MTH-stratified-logrank, WF-stratified-cox-data]
+related: [CON-logrank-vs-cox, CON-hazard-ratio, CON-confirmatory-methods-overview, CON-estimand, CON-sensitivity-analysis, CON-stratified-randomization, CON-test-statistic, CON-ci-width, WF-sample-size-calc, CON-regression, MTH-kaplan-meier, CON-survival-analysis-non-clinical, CON-reliability-engineering, CON-censoring, CON-km-logrank-cox-example, CON-cdisc-variable-naming, MTH-stratified-logrank, WF-stratified-cox-data, CON-orr, CON-pfs-vs-os]
 sources: ["Claude 对话（inbox: Survival Analysis.md）", "Claude 对话（inbox: regression.md）", "Claude 对话（inbox: at_risk_event.md）"]
 status: draft
-updated: 2026-11-19
+updated: 2026-12-11
 ---
 
 > 出处待补：本卡内容来自 Claude 对话（inbox: Survival Analysis.md；"普通回归为什么处理不了删失"一节来自 regression.md；"常见的事件定义"来自 at_risk_event.md），属 AI 生成内容，未引用原始文献（如 Collett《Modelling Survival Data in Medical Research》、Klein & Moeschberger、SAS PROC LIFETEST / PHREG 文档、CDISC ADaM ADTTE 规范）。本卡是第 5 章的导航页，各方法的细节在链接的卡片里。
@@ -38,6 +38,8 @@ updated: 2026-11-19
 | 至首次不良事件时间（TTAE） | 首次出现某种不良事件 |
 | 至停药时间 | 因任何原因停止治疗 |
 | 至起效时间 | 首次达到疗效标准，比如关节炎试验里首次达到 ACR20 |
+
+PFS 与 OS 的对比、为什么用 PFS、解读注意事项见 [CON-pfs-vs-os](CON-pfs-vs-os.md)。
 
 最后一行说明，事件不一定是坏事。"至起效时间"里，事件是"病情好转"，这时曲线下降得越快越好。
 
@@ -173,6 +175,7 @@ cox.zph(cox)                                       # PH 假设检验
 - [CON-censoring](CON-censoring.md)：删失原因、删失日期、SAP 删失规则
 - [CON-km-logrank-cox-example](CON-km-logrank-cox-example.md)：三件套的 10 人串算
 - [CON-cdisc-variable-naming](../../cdisc/CON-cdisc-variable-naming.md)：ADaM / SDTM 变量名的拆解规则
+- [CON-pfs-vs-os](CON-pfs-vs-os.md)：肿瘤试验 PFS 与 OS 对比
 
 ## 出处
 

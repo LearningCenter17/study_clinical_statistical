@@ -2,7 +2,7 @@
 id: MTH-breslow-day
 title: "Breslow-Day 检验：各层 OR 是否同质（Breslow-Day Test for Homogeneity of Odds Ratios）"
 categories: [binary-endpoint, breslow-day, homogeneity, odds-ratio, cmh, stratification, interaction, tarone, sas, proc-freq]
-related: [MTH-CMH, CON-odds-ratio, CON-chi-square-distribution, CON-degrees-of-freedom, CON-stratified-randomization, CON-type-I-II-error]
+related: [MTH-CMH, CON-odds-ratio, CON-chi-square-distribution, CON-degrees-of-freedom, CON-stratified-randomization, CON-type-I-II-error, CON-subgroup-analysis]
 sources: ["Claude 对话（inbox: CMH_OR_all.md）"]
 status: draft
 updated: 2026-11-18

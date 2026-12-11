@@ -2,7 +2,7 @@
 id: CON-censoring
 title: "删失：原因、删失日期怎么取、SAP 删失规则与 ADTTE 中的 CNSR（Censoring）"
 categories: [survival, censoring, right-censoring, interval-censoring, left-censoring, administrative-censoring, loss-to-follow-up, sap, adtte, cnsr, pfs, os, statistical-programming, qc]
-related: [CON-survival-analysis-overview, MTH-kaplan-meier, CON-estimand, CON-sensitivity-analysis, GOT-ice-reason-collection, CON-km-logrank-cox-example, CON-cdisc-variable-naming, WF-stratified-cox-data]
+related: [CON-survival-analysis-overview, MTH-kaplan-meier, CON-estimand, CON-sensitivity-analysis, GOT-ice-reason-collection, CON-km-logrank-cox-example, CON-cdisc-variable-naming, WF-stratified-cox-data, CON-pfs-vs-os]
 sources: ["Claude 对话（inbox: censoring.md）"]
 status: draft
 updated: 2026-11-19

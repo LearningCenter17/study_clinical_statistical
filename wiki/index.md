@@ -52,7 +52,7 @@ title: 知识库索引
 - [MTH-ci-construction](cards/inference/MTH-ci-construction.md) — CI 怎么构造：1.96 vs t 临界值（小样本用 1.96 覆盖率不足）；不同统计量的方法（均值用 t、比例用 Clopper-Pearson / Wilson / Newcombe、HR / OR 在 log 尺度用 z）及 HR 算例
 - [CON-credible-interval](cards/inference/CON-credible-interval.md) — 置信区间 vs 贝叶斯可信区间（CrI）：两派对"概率"的理解、先验与后验、27/60 应答率的两种区间（`binom.test` vs `qbeta`）、临床试验中何时用 CrI 及 CSR 的规范写法
 - [CON-ci-width](cards/inference/CON-ci-width.md) — CI 宽度由什么决定（SD、n、置信水平、分析方法、率的大小、事件数）；生存终点看事件数 SE(log HR) ≈ 2/√D；窄 CI ≠ 结论可靠（偏倚、临床意义）
-- [TLF-forest-plot](cards/methods/TLF-forest-plot.md) — 森林图怎么读：方块 = 点估计、横线 = 95% CI，碰到 HR = 1 竖虚线即跨 1（p > 0.05）；对数刻度使获益与有害对称显示；横线长 = 估计不精确；方块按权重 / 事件数缩放；ggplot2 画法
+- [TLF-forest-plot](cards/methods/TLF-forest-plot.md) — 森林图怎么读：方块 = 点估计、横线 = 95% CI，碰到 HR = 1 竖虚线即跨 1（p > 0.05）；对数刻度使获益与有害对称显示；横线长 = 估计不精确；方块按权重 / 事件数缩放；ggplot2 画法；亚组森林图的组成（亚组行、无效线 1 / 0、总体菱形、n / 事件数 / 交互 P 列）与读法（看是否围绕总体效应，不看单个亚组 CI 是否跨 1）
 - [GOT-skewed-small-sample](cards/methods/continuous/GOT-skewed-small-sample.md) — 小样本偏态（CRP 例子）：均值本身不可靠，Welch 也救不了；log 转换（几何均数比）或 Mann-Whitney；方法须预先指定
 
 待建：P 值的常见误解（2.4）、单侧 vs 双侧检验辨析（2.4）
@@ -69,6 +69,7 @@ title: 知识库索引
 ## 4. 二分类终点：CMH、logistic、率差置信区间
 
 - [CON-response-rate](cards/methods/binary/CON-response-rate.md) — 应答的定义与各领域标准（RECIST、ACR20、PASI 75）；应答概率 p（真值）vs 应答率 p̂（估计）、ORR 与 CI 示例；RECIST 1.1 判定 PR / CR 的三个条件与确认（confirmation）；抛硬币 / `rbinom` 类比；同样适用于 AE 发生率；中英术语（response rate、responder analysis）、ASAS40 定义；ADRS 参数（OVRLRESP / BOR / CBOR）与 ORR 算法
+- [CON-orr](cards/methods/binary/CON-orr.md) — 肿瘤 ORR = (CR + PR) / 分析人群；评估标准（RECIST 1.1、Lugano、iRECIST）；BOR 推导规则（确认、SD 最短持续时间、PD / 新治疗后截断、无基线后评估 = NE 仍在分母）；SDTM TU / TR / RS → ADTR → ADRS → ADSL；Clopper-Pearson、分层 CMH、率差 CI；BOR 疗效表、瀑布图、泳道图；DCR、DoR、CBR；与 ACR20 等非肿瘤 response rate 的区别
 - [CON-ordinal-data](cards/methods/ordinal/CON-ordinal-data.md) — 有序分类数据：能排序但不能做算术；临床例子（CTCAE、RECIST、mRS、CGI）；描述用 n (%)，比较用 CMH（row mean scores）/ Wilcoxon / proportional odds model；多级总分量表常当连续处理
 - [CON-odds-ratio](cards/methods/binary/CON-odds-ratio.md) — odds 与概率的换算；OR = 两组 odds 之比 = ad / bc（交叉乘积比）、怎么解读；与率差 RD、相对危险度 RR 的区别（80% vs 70%：RD 10%、RR 1.14、OR 1.71，OR ≠ "可能性是几倍"，罕见事件时 OR ≈ RR）；为什么常用 OR（logistic、对称性、CMH）；TLF 报告与 R / SAS 代码
 - [MTH-chi-square](cards/methods/binary/MTH-chi-square.md) — 卡方检验（Pearson χ²）：名字由来、独立性检验与拟合优度检验、2×2 表逐格手算 (O − E)² / E（χ² = 9.09，df = 1，p = 0.0026）、为什么要除以 E、R 复核与 Yates 校正
@@ -86,6 +87,7 @@ title: 知识库索引
 - [MTH-kaplan-meier](cards/methods/tte/MTH-kaplan-meier.md) — 6 人算例逐步手算 KM（在险 6 / 4 / 2、S = 0.833 / 0.625 / 0.313）；在险集规则（观测时间 ≥ t，事件 / 删失那一刻仍计入）；删失不让曲线下降但减少分母、在险少时 1 个事件让曲线减半；在险人数决定曲线可信度、暴露两组随访是否均衡、是 log-rank / Cox 的计算基础；number at risk 表（`tern::g_km`、`add_risktable`、`n.risk` QC）；闯关相乘与公式 ∏(1 − dᵢ/nᵢ)；含并列死亡的第二个算例（3, 5+, 6, 6, 9+, 12 → S = 0.833 / 0.417 / 0）；中位生存与 NR、Greenwood 方差、非信息性删失前提
 - [CON-km-logrank-cox-example](cards/methods/tte/CON-km-logrank-cox-example.md) — 三件套各答什么问题（KM 描述 / log-rank 检验 / Cox 估计，类比均值 / t 检验 / 回归），TLF 生存表 = KM 中位 + log-rank p + Cox HR；两组 10 人串算：KM（A 组中位 NR、B 组 6 个月）、log-rank 逐时刻实际 vs 预期（A 实际 2、预期 3.93，χ² 3.35，p 0.067）、Cox HR 0.17（0.02–1.53）、Wald p 0.11
 - [CON-censoring](cards/methods/tte/CON-censoring.md) — 删失的定义；常见原因（行政删失、失访、撤回同意、按 SAP 规则主动删失，如 PFS 中开始新抗肿瘤治疗）；删失日期取"最后一次能确认事件未发生"的日期（OS 最后确认存活、PFS 最后一次充分肿瘤评估）；ADTTE 中 CNSR（1 及以上区分删失原因）/ ADT / EVNTDESC / CNSDTDSC，先把 SAP 规则整理成表；右 / 区间 / 左删失，KM 只能处理右删失
+- [CON-pfs-vs-os](cards/methods/tte/CON-pfs-vs-os.md) — 肿瘤试验 PFS（至进展或死亡）vs OS（至任何原因死亡）：为什么看 PFS（周期短、少受后续治疗 / crossover 混杂、疾病控制）；KM 曲线各看什么（mPFS、时间点无进展率 vs 长拖尾）；对比表（观察周期、偏倚、BICR、监管角色）；注意事项（评估频率与 informative censoring、RECIST / iRECIST 与假性进展、PFS 获益未必转化为 OS）
 - [CON-hazard-ratio](cards/methods/tte/CON-hazard-ratio.md) — HR 的含义（瞬时速率之比）、HR = 1 作为 H₀；为什么在 log 尺度分析；CI 与 Wald P 值算例、CI 不对称及 TLF QC（log 尺度等距、四舍五入导致的偏差、用全精度 β / SE 反算比对）；报告怎么读、HR ≠ 事件人数比例；R `summary(coxph)` 输出列对照
 - [CON-logrank-vs-cox](cards/methods/tte/CON-logrank-vs-cox.md) — log-rank（曲线相同、给 P 值）与 Cox（HR = 1、给 HR 和 CI）的 H₀、分工、P 值与 CI 偶尔不一致的原因；SAS / R（分层 coxph、survdiff）代码
 - [MTH-stratified-logrank](cards/methods/tte/MTH-stratified-logrank.md) — 分层 log-rank：层内算 O − E 与方差再跨层加总（风险集按层构建）、公式；为什么分层（基线风险不同、analyze as you randomize，不分层偏保守）；各层效应方向不一致时正负相抵、层太多太小时效能下降；配套分层 Cox 估 HR；R `strata()`、SAS `strata … / group=`；分层与不分层结果的比较
@@ -128,8 +130,9 @@ title: 知识库索引
 
 - [CON-dose-escalation-design](cards/design/CON-dose-escalation-design.md) — 一期剂量递增设计：MTD 与目标毒性率；3+3（规则）、CRM / BLRM / EWOC（模型）、BOIN（模型辅助，查表执行）对比；Project Optimus；一期其他统计分析与 R 包
 - [WF-pregnancy-reporting](cards/safety/WF-pregnancy-reporting.md) — 妊娠报告与随访：24 小时内填妊娠报告表、随访到妊娠结局、伴侣怀孕需单独知情同意；试验结束 / 锁库后改走药物警戒（安全数据库、快速报告、DSUR / PSUR），EDC 与 SDTM 中可能看不到；报告期（约 5 个半衰期，男性加约 90 天，生物制剂更长）与超出报告期的处理
+- [CON-subgroup-analysis](cards/methods/CON-subgroup-analysis.md) — 亚组分析问的是治疗效应在不同人群是否一致；treatment × subgroup 交互检验（logistic / Cox / ANCOVA 加交互项，LRT 或 Wald，df = k − 1）；定量 vs 定性交互；常见坑（功效低约需 4 倍样本、多重性 / 探索性、不比较亚组内 P 值、按分层因子定义的亚组要去掉该分层、切点预设、小亚组）；tern 函数与 `glm` + `anova(test = "LRT")`
 
-待建：亚组分析与森林图、计数终点的负二项回归（如呼吸领域急性加重率）、一期 PK 统计（NCA、剂量比例性 power model、浓度-QTc）
+待建：计数终点的负二项回归（如呼吸领域急性加重率）、一期 PK 统计（NCA、剂量比例性 power model、浓度-QTc）
 
 ## CDISC 数据标准
 

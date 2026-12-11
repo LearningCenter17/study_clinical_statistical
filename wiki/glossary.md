@@ -54,6 +54,11 @@ title: 中英术语对照
 | 效应量 | effect size | | [CON-sample-size-power](cards/design/CON-sample-size-power.md) |
 | 置信区间 | confidence interval | CI | [CON-confidence-interval](cards/inference/CON-confidence-interval.md) |
 | 森林图 | forest plot | | [TLF-forest-plot](cards/methods/TLF-forest-plot.md) |
+| 亚组森林图 | subgroup forest plot | | [TLF-forest-plot](cards/methods/TLF-forest-plot.md) |
+| 亚组分析 | subgroup analysis | | [CON-subgroup-analysis](cards/methods/CON-subgroup-analysis.md) |
+| 治疗 × 亚组交互作用检验 | treatment-by-subgroup interaction test | | [CON-subgroup-analysis](cards/methods/CON-subgroup-analysis.md) |
+| 似然比检验 † | likelihood ratio test | LRT | [CON-subgroup-analysis](cards/methods/CON-subgroup-analysis.md) |
+| 无效线 † | line of no effect | | [TLF-forest-plot](cards/methods/TLF-forest-plot.md) |
 | 点估计 | point estimate † | | [CON-confidence-interval](cards/inference/CON-confidence-interval.md) |
 | 覆盖率 | coverage | | [CON-confidence-interval](cards/inference/CON-confidence-interval.md) |
 | 可信区间 | credible interval | CrI | [CON-credible-interval](cards/inference/CON-credible-interval.md) |
@@ -101,6 +106,19 @@ title: 中英术语对照
 | 应答概率 / 应答率 | response probability / response rate | p / p̂ | [CON-response-rate](cards/methods/binary/CON-response-rate.md) |
 | 客观缓解率 | objective response rate | ORR | [CON-response-rate](cards/methods/binary/CON-response-rate.md) |
 | 最佳总体应答 | best overall response | BOR | [CON-response-rate](cards/methods/binary/CON-response-rate.md) |
+| 时间点疗效 † | timepoint response | | [CON-orr](cards/methods/binary/CON-orr.md) |
+| 完全缓解 | complete response | CR | [CON-response-rate](cards/methods/binary/CON-response-rate.md) |
+| 部分缓解 | partial response | PR | [CON-response-rate](cards/methods/binary/CON-response-rate.md) |
+| 疾病稳定 | stable disease | SD | [CON-orr](cards/methods/binary/CON-orr.md) |
+| 疾病进展 | progressive disease | PD | [CON-orr](cards/methods/binary/CON-orr.md) |
+| 最低值（病灶直径总和） | nadir | | [CON-orr](cards/methods/binary/CON-orr.md) |
+| 疾病控制率 | disease control rate | DCR | [CON-orr](cards/methods/binary/CON-orr.md) |
+| 缓解持续时间 | duration of response | DoR | [CON-orr](cards/methods/binary/CON-orr.md) |
+| 临床获益率 | clinical benefit rate | CBR | [CON-orr](cards/methods/binary/CON-orr.md) |
+| 瀑布图 | waterfall plot | | [CON-orr](cards/methods/binary/CON-orr.md) |
+| 泳道图 | swimmer plot | | [CON-orr](cards/methods/binary/CON-orr.md) |
+| 免疫治疗实体瘤疗效评价标准 † | immune RECIST | iRECIST | [CON-orr](cards/methods/binary/CON-orr.md) |
+| Lugano 淋巴瘤疗效评价标准 † | Lugano classification | | [CON-orr](cards/methods/binary/CON-orr.md) |
 | 确认 | confirmation | | [CON-response-rate](cards/methods/binary/CON-response-rate.md) |
 | 应答者分析 | responder analysis | | [CON-response-rate](cards/methods/binary/CON-response-rate.md) |
 | 卡方检验 | chi-square test / Pearson's chi-squared test | χ² | [MTH-chi-square](cards/methods/binary/MTH-chi-square.md) |
@@ -171,8 +189,14 @@ title: 中英术语对照
 | 加速失效时间模型 † | accelerated failure time model † | AFT | [CON-survival-analysis-non-clinical](cards/non-clinical/CON-survival-analysis-non-clinical.md) |
 | 留存曲线 | retention curve † |  | [CON-survival-analysis-non-clinical](cards/non-clinical/CON-survival-analysis-non-clinical.md) |
 | 时间-事件分析数据集 | ADaM time-to-event dataset † | ADTTE | [CON-survival-analysis-overview](cards/methods/tte/CON-survival-analysis-overview.md) |
-| 总生存期 | overall survival † | OS | [CON-survival-analysis-overview](cards/methods/tte/CON-survival-analysis-overview.md) |
-| 无进展生存期 | progression-free survival † | PFS | [CON-survival-analysis-overview](cards/methods/tte/CON-survival-analysis-overview.md) |
+| 总生存期 | overall survival † | OS | [CON-pfs-vs-os](cards/methods/tte/CON-pfs-vs-os.md) |
+| 无进展生存期 | progression-free survival † | PFS | [CON-pfs-vs-os](cards/methods/tte/CON-pfs-vs-os.md) |
+| 中位无进展生存期 | median progression-free survival † | mPFS | [CON-pfs-vs-os](cards/methods/tte/CON-pfs-vs-os.md) |
+| 后续治疗 | subsequent therapy | | [CON-pfs-vs-os](cards/methods/tte/CON-pfs-vs-os.md) |
+| 交叉治疗 | crossover | | [CON-pfs-vs-os](cards/methods/tte/CON-pfs-vs-os.md) |
+| 盲态独立中心评审 † | blinded independent central review † | BICR | [CON-pfs-vs-os](cards/methods/tte/CON-pfs-vs-os.md) |
+| 信息性删失 † | informative censoring | | [CON-pfs-vs-os](cards/methods/tte/CON-pfs-vs-os.md) |
+| 假性进展 | pseudoprogression | | [CON-pfs-vs-os](cards/methods/tte/CON-pfs-vs-os.md) |
 | 至首次不良事件时间 | time to first adverse event † | TTAE | [CON-survival-analysis-overview](cards/methods/tte/CON-survival-analysis-overview.md) |
 
 ## 6. 缺失数据与敏感性分析
