@@ -2,7 +2,7 @@
 id: MTH-GLMM
 title: "广义线性混合模型（GLMM, Generalized Linear Mixed Model）"
 categories: [glmm, mixed-model, random-effects, glm, logistic-regression, repeated-measures, binary-endpoint, count-endpoint, conditional-effect, marginal-effect, gee, estimand, lme4, glimmix, r, sas]
-related: [MTH-MMRM, CON-regression, CON-odds-ratio, CON-hr-non-collapsibility, CON-estimand, CON-missing-data, CON-sensitivity-analysis, CON-response-rate, MTH-CMH, CON-covariate]
+related: [MTH-MMRM, CON-regression, CON-odds-ratio, CON-hr-non-collapsibility, CON-estimand, CON-missing-data, CON-sensitivity-analysis, CON-response-rate, MTH-CMH, CON-covariate, CON-confirmatory-methods-overview]
 sources: ["Claude 对话（inbox: GLMM.md）"]
 status: draft
 updated: 2026-12-11
