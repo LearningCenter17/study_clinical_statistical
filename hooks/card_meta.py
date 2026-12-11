@@ -1,5 +1,5 @@
 """MkDocs hook：在每张卡片标题下显示 frontmatter 中的状态、更新日期、相关卡片和出处，
-并把侧边栏的文件夹名换成中文。卡片内容本身不做任何修改。"""
+并把侧边栏的文件夹名换成中文、文件夹内的卡片按类型（概念 / 统计方法 / 坑等）分组。卡片内容本身不做任何修改。"""
 
 import posixpath
 
@@ -71,6 +71,50 @@ def _tidy(items):
 # 文件夹内：按卡片类型
 _TYPE_ORDER = ["index.md", "glossary.md", "glossary", "decision", "CON", "MTH", "WF", "CODE", "TLF", "GOT", "REF"]
 
+# 文件夹内按卡片类型分组时的小标题（前缀 → 中文名）
+TYPE_GROUPS = {
+    "CON": "概念",
+    "MTH": "统计方法",
+    "WF": "操作流程",
+    "CODE": "代码",
+    "TLF": "TLF 呈现",
+    "GOT": "坑",
+    "REF": "法规 / 文献",
+}
+
+
+def _group_by_type(items):
+    """主题文件夹内：卡片按前缀归入"概念 / 统计方法 / 坑"等小节。
+    文件夹里只有一种类型时不分组；子文件夹保持在后面。"""
+    for it in items:
+        if it.is_section and getattr(it, "_kb_key", None):
+            _group_by_type(it.children)
+
+    pages = [it for it in items if it.is_page]
+    prefixes = []
+    for p in pages:
+        prefix = posixpath.basename(p.file.src_uri).split("-", 1)[0]
+        if prefix not in TYPE_GROUPS:
+            return  # 顶层（索引、术语表等）或不认识的文件，不分组
+        if prefix not in prefixes:
+            prefixes.append(prefix)
+    if len(prefixes) < 2:
+        return
+
+    from mkdocs.structure.nav import Section
+
+    parent = pages[0].parent
+    groups = []
+    for prefix in prefixes:  # pages 已按类型排好序，prefixes 的顺序即类型顺序
+        children = [p for p in pages
+                    if posixpath.basename(p.file.src_uri).split("-", 1)[0] == prefix]
+        group = Section(TYPE_GROUPS[prefix], children)
+        group.parent = parent
+        for c in children:
+            c.parent = group
+        groups.append(group)
+    items[:] = groups + [it for it in items if not it.is_page]
+
 
 def on_nav(nav, config, files):
     items = []
@@ -83,6 +127,7 @@ def on_nav(nav, config, files):
         else:
             items.append(it)
     _tidy(items)
+    _group_by_type(items)
     nav.items[:] = items
     return nav
 
