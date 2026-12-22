@@ -2,7 +2,7 @@
 id: CON-subgroup-analysis
 title: "亚组分析与交互作用检验（Subgroup Analysis, Treatment-by-Subgroup Interaction）"
 categories: [subgroup-analysis, interaction, treatment-by-subgroup, forest-plot, logistic-regression, likelihood-ratio-test, multiplicity, exploratory, r, tern]
-related: [TLF-forest-plot, MTH-breslow-day, CON-prognostic-factor, CON-stratified-randomization, MTH-CMH, CON-type-I-II-error, CON-confidence-interval, CON-orr, CON-sensitivity-analysis, CON-sample-size-power]
+related: [TLF-forest-plot, MTH-breslow-day, CON-prognostic-factor, CON-stratified-randomization, MTH-CMH, CON-type-I-II-error, CON-confidence-interval, CON-orr, CON-sensitivity-analysis, CON-sample-size-power, CON-likelihood]
 sources: ["Claude 对话（inbox: Subgroup_Forest_Plot.md）"]
 status: draft
 updated: 2026-12-09

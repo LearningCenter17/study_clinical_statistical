@@ -5,7 +5,7 @@ categories: [inference, t-distribution, degrees-of-freedom, null-distribution]
 related: [MTH-t-test, CON-p-value, CON-test-statistic, CON-degrees-of-freedom, CON-distribution-family, CON-normal-distribution, CON-confidence-interval, MTH-ci-construction, GOT-ttest-student-vs-welch, CON-chi-square-distribution]
 sources: ["Claude 对话（inbox: t_distribution.md）", "Claude 对话（inbox: t_conception.md）", "Claude 对话（inbox: distribution.md）", "Claude 对话（inbox: degreeOfFreedom.md）", "Claude 对话（inbox: PValue_ttest.md）", "Claude 对话（inbox: t_test_mean.md）", "Claude 对话（inbox: pvalue_tvalue.md）"]
 status: draft
-updated: 2026-11-18
+updated: 2026-12-11
 ---
 
 > 出处待补：本卡内容来自 Claude 对话（inbox: t_distribution.md、t_conception.md、distribution.md、degreeOfFreedom.md、PValue_ttest.md、t_test_mean.md、pvalue_tvalue.md），属 AI 生成内容，未引用原始文献。
@@ -26,6 +26,10 @@ t 分布的形状**只由自由度（df）决定**（自由度是什么、各检
 原因：t 值已经被"标准化"——分子除以标准误，单位和量级都被消掉，剩下的只是一个纯粹的倍数。所以数学家能提前把每个自由度的 t 分布算好，做成表格或函数，所有人通用。
 
 **对于给定的自由度，t 分布是固定的；不同自由度对应不同的 t 分布**，所以它是一个"家族"，自由度是唯一的参数。
+
+![t 分布随自由度变化：df = 1、2、5、10 与标准正态分布对比](../../images/t-distribution-df.png)
+
+> 图：自由度越小，峰越低、尾巴越厚；df = 10 时已很接近标准正态（黑线）。图由 Li 添加，出处待补。
 
 ## 不变的特征
 

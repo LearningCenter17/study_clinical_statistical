@@ -73,6 +73,12 @@ title: 中英术语对照
 | Fisher 精确检验 | Fisher's exact test | | [CON-test-selection](cards/inference/CON-test-selection.md) |
 | 连续性校正 | continuity correction | | [CON-continuity-correction](cards/inference/CON-continuity-correction.md) |
 | Yates 校正 | Yates' continuity correction | | [CON-continuity-correction](cards/inference/CON-continuity-correction.md) |
+| 似然函数 | likelihood function | | [CON-likelihood](cards/inference/CON-likelihood.md) |
+| 最大似然估计 | maximum likelihood estimation | MLE | [CON-likelihood](cards/inference/CON-likelihood.md) |
+| 对数似然 | log-likelihood | | [CON-likelihood](cards/inference/CON-likelihood.md) |
+| 似然比 | likelihood ratio | | [CON-likelihood](cards/inference/CON-likelihood.md) |
+| 得分函数 | score function | | [CON-likelihood](cards/inference/CON-likelihood.md) |
+| 费雪信息 | Fisher information | | [CON-likelihood](cards/inference/CON-likelihood.md) |
 
 ## 3. 连续型终点
 
@@ -168,7 +174,7 @@ title: 中英术语对照
 | 边际 HR / 条件 HR | marginal / conditional hazard ratio † | | [CON-hr-non-collapsibility](cards/methods/tte/CON-hr-non-collapsibility.md) |
 | Cox 模型 | Cox proportional hazards model | | [CON-logrank-vs-cox](cards/methods/tte/CON-logrank-vs-cox.md) |
 | 删失 | censoring | CNSR | [CON-censoring](cards/methods/tte/CON-censoring.md) |
-| 似然 | likelihood | | [CON-survival-analysis-overview](cards/methods/tte/CON-survival-analysis-overview.md) |
+| 似然 | likelihood | | [CON-likelihood](cards/inference/CON-likelihood.md) |
 | 结点（事件时间相同） | tied event times | | [CON-logrank-vs-cox](cards/methods/tte/CON-logrank-vs-cox.md) |
 | 误分层 | mis-stratification | | [WF-stratified-cox-data](cards/methods/tte/WF-stratified-cox-data.md) |
 | 合并层 | pooling (of strata) † | | [WF-stratified-cox-data](cards/methods/tte/WF-stratified-cox-data.md) |
@@ -300,6 +306,14 @@ title: 中英术语对照
 | 重要医学事件术语列表 † | Important Medical Event Terms List | IME | [CON-sae-criteria](cards/cdisc/CON-sae-criteria.md) |
 | Hy's Law（海氏法则）† | Hy's Law |  | [CON-sae-criteria](cards/cdisc/CON-sae-criteria.md) |
 | 特别关注的不良事件 † | adverse event of special interest | AESI | [CON-sae-criteria](cards/cdisc/CON-sae-criteria.md) |
+| 发生率 / 发病率 | incidence | | [CON-incidence](cards/safety/CON-incidence.md) |
+| 累积发生率 / 发生比例 | cumulative incidence / incidence proportion | | [CON-incidence](cards/safety/CON-incidence.md) |
+| 发生率密度 / 人时发生率 | incidence rate / person-time rate | IR | [CON-incidence](cards/safety/CON-incidence.md) |
+| 风险人时 | person-time at risk | | [CON-incidence](cards/safety/CON-incidence.md) |
+| 患病率 † | prevalence | | [CON-incidence](cards/safety/CON-incidence.md) |
+| 事件率 | event rate | | [CON-incidence](cards/safety/CON-incidence.md) |
+| 暴露校正发生率 | exposure-adjusted incidence rate † | EAIR | [CON-incidence](cards/safety/CON-incidence.md) |
+| ≥ 3 级不良事件发生率 † | incidence of Grade ≥ 3 adverse events | | [CON-incidence](cards/safety/CON-incidence.md) |
 
 ## CDISC 数据标准
 
