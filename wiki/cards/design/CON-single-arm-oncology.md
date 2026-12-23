@@ -2,7 +2,7 @@
 id: CON-single-arm-oncology
 title: "肿瘤试验为什么常用单臂设计（Single-Arm Trials in Oncology）"
 categories: [design, single-arm, oncology, historical-control, orr, dor, accelerated-approval, basket-trial, simon, regulatory, fda, tlf]
-related: [CON-simon-two-stage, CON-non-comparative-design, CON-orr, CON-response-rate, CON-pfs-vs-os, MTH-ci-construction, CON-dose-escalation-design, MTH-kaplan-meier]
+related: [CON-simon-two-stage, CON-non-comparative-design, CON-orr, CON-response-rate, CON-pfs-vs-os, MTH-ci-construction, CON-dose-escalation-design, MTH-kaplan-meier, CON-km-median]
 sources: ["Claude 对话（inbox: cancer_clinical.md）"]
 status: draft
 updated: 2026-12-11

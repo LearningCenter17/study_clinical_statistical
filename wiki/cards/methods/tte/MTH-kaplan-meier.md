@@ -2,10 +2,10 @@
 id: MTH-kaplan-meier
 title: "Kaplan-Meier 估计与在险人数：闯关相乘、逐步手算（含并列死亡）、在险集规则、中位生存与 number at risk 表（Kaplan-Meier Estimator and Number at Risk）"
 categories: [survival, kaplan-meier, number-at-risk, censoring, risk-set, km-plot, tlf, tern, ggsurvfit, proc-lifetest, median-survival, greenwood, non-informative-censoring, tied-events]
-related: [CON-survival-analysis-overview, CON-logrank-vs-cox, CON-hazard-ratio, CON-ci-width, CON-confirmatory-methods-overview, CON-survival-analysis-non-clinical, CON-reliability-engineering, CON-censoring, CON-km-logrank-cox-example, MTH-stratified-logrank, CON-pfs-vs-os, CON-single-arm-oncology]
+related: [CON-survival-analysis-overview, CON-logrank-vs-cox, CON-hazard-ratio, CON-ci-width, CON-confirmatory-methods-overview, CON-survival-analysis-non-clinical, CON-reliability-engineering, CON-censoring, CON-km-logrank-cox-example, MTH-stratified-logrank, CON-pfs-vs-os, CON-single-arm-oncology, CON-km-median]
 sources: ["Claude 对话（inbox: at_risk_event.md）", "Claude 对话（inbox: Kaplan–Meier_1.md）", "Claude 对话（inbox: KM_log_rank_cox_1.md）"]
 status: draft
-updated: 2026-11-19
+updated: 2026-12-23
 ---
 
 > 出处待补：本卡内容来自 Claude 对话（inbox: at_risk_event.md；"核心思路：闯关相乘"、"第二个例子"、"从曲线上读什么"、"关键前提"四节来自 Kaplan–Meier_1.md），属 AI 生成内容，未引用原始文献（如 Kaplan & Meier 1958、Collett《Modelling Survival Data in Medical Research》）。算例已由 Claude 在 R 4.5.2 中复核。生存分析的整体框架（删失、S(t)、log-rank、Cox）见 [CON-survival-analysis-overview](CON-survival-analysis-overview.md)；"事件"在各终点里指什么见该卡第 1 节。
@@ -127,7 +127,7 @@ KM 的巧妙之处在于：**删失的人在被删失之前都算数，删失之
 
 > 以下来自 Claude 对话（inbox: Kaplan–Meier_1.md），AI 生成，出处待补。
 
-- **中位生存时间**：S(t) 第一次降到 ≤ 0.5 的时间。上面的例子里是 6 个月。如果曲线一直没降到 0.5，就报告"未达到（NR）"。
+- **中位生存时间**：S(t) 第一次降到 ≤ 0.5 的时间。上面的例子里是 6 个月。如果曲线一直没降到 0.5，就报告"未达到（NR）"。边界情形（恰好等于 0.5、尾部删失）、为什么不用均值、R / SAS 核对见 [CON-km-median](CON-km-median.md)。
 - **某个时间点的生存率**：比如 12 个月生存率，直接读曲线高度，再配上置信区间。置信区间通常用 **Greenwood 公式**算方差，再做 log-log 变换，SAS 和 R 的默认设置不太一样，做 double programming 的时候常在这里对不上（具体默认值见本卡下文和 [CON-survival-analysis-overview](CON-survival-analysis-overview.md#6-落到临床编程上)）。
 - **两组比较**：KM 本身只负责"描述"，比较两条曲线一般用 **log-rank 检验**，要估计效应大小就用 **Cox 模型**算 HR（见 [CON-logrank-vs-cox](CON-logrank-vs-cox.md)、[CON-hazard-ratio](CON-hazard-ratio.md)）。
 
