@@ -2,7 +2,7 @@
 id: CON-sae-criteria
 title: "SAE 判定标准与 SDTM 变量：AESER 与 AESDTH / AESLIFE / AESHOSP / AESDISAB / AESCONG / AESMIE，及残疾、重要医学事件的判断（SAE Criteria）"
 categories: [cdisc, sdtm, adverse-event, sae, aeser, aescong, aesmie, aesdisab, ich-e2a, safety, congenital-anomaly, disability, ime-list, hys-law, aesi, listing]
-related: [CON-ae-severity-asev, CON-cdisc-variable-naming, WF-pregnancy-reporting, CON-meddra-hierarchy]
+related: [CON-ae-severity-asev, CON-cdisc-variable-naming, WF-pregnancy-reporting, CON-meddra-hierarchy, CON-incidence]
 sources: ["Claude 对话（inbox: congenital_anomaly.md）", "Claude 对话（inbox: Disability_incapacity.md）", "Claude 对话（inbox: Medically_Important.md）"]
 status: draft
 updated: 2026-11-20

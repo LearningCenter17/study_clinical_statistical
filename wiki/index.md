@@ -34,6 +34,7 @@ title: 知识库索引
 - [CON-normal-distribution](cards/inference/CON-normal-distribution.md) — 标准正态 N(0, 1) 只有一条、μ 定位置 σ 定胖瘦、标准化 z = (x − μ) / σ；1.96 是 97.5% 分位数及其数值求法（`qnorm`、`integrate` + `uniroot`）；1.96 vs t 临界值
 - [CON-t-distribution](cards/inference/CON-t-distribution.md) — t 分布只由自由度决定、随 df 的形状变化；**各 df 的临界值与 t = 2 时 P 值对照表**；t 与 z 的区别（σ 未知、Gosset）及"n ≥ 30 当 Z 用"的分歧；与正态分布对比
 - [CON-chi-square-distribution](cards/inference/CON-chi-square-distribution.md) — 卡方分布 = 独立标准正态的平方和；Z² 的均值 1、95% 分位数 1.96² = 3.84，自由度 = 独立项个数（df 2 → 5.99）；卡方检验每项 (O − E)/√E ≈ Z 的由来、期望值 ≥ 5 的原因、2×2 表 4 项只有 1 个自由度；R 模拟
+- [CON-likelihood](cards/inference/CON-likelihood.md) — 似然 vs 概率（果 → 因，数据固定参数未知）；暗箱摸球例子与似然曲线、MLE（最高点，4/5 = 0.8）、对数似然；似然比（模型比较、LRT）、得分与费雪信息（曲线尖锐程度 = 信息量）；为什么重要（logistic、生存、混合模型、贝叶斯 后验 ∝ 先验 × 似然）；似然 ≠ 参数的概率、小样本 MLE 过度顺从数据
 
 ### 2.3 检验方法的选择与计算
 
@@ -137,6 +138,7 @@ title: 知识库索引
 
 - [CON-dose-escalation-design](cards/design/CON-dose-escalation-design.md) — 一期剂量递增设计：MTD 与目标毒性率；3+3（规则）、CRM / BLRM / EWOC（模型）、BOIN（模型辅助，查表执行）对比；Project Optimus；一期其他统计分析与 R 包
 - [WF-pregnancy-reporting](cards/safety/WF-pregnancy-reporting.md) — 妊娠报告与随访：24 小时内填妊娠报告表、随访到妊娠结局、伴侣怀孕需单独知情同意；试验结束 / 锁库后改走药物警戒（安全数据库、快速报告、DSUR / PSUR），EDC 与 SDTM 中可能看不到；报告期（约 5 个半衰期，男性加约 90 天，生物制剂更长）与超出报告期的处理
+- [CON-incidence](cards/safety/CON-incidence.md) — 发生率 = 时间窗内新发事件的频率；累积发生率（比例）vs 人时发生率（per 100 person-years，暴露时长不等时更可比）；与 prevalence、event rate、EAIR 的区别；ADAE 汇总分子去重（每人计一次、取最严重）、分母为安全性集；Grade ≥ 3 AE 发生率的定义与公式
 - [CON-subgroup-analysis](cards/methods/CON-subgroup-analysis.md) — 亚组分析问的是治疗效应在不同人群是否一致；treatment × subgroup 交互检验（logistic / Cox / ANCOVA 加交互项，LRT 或 Wald，df = k − 1）；定量 vs 定性交互；常见坑（功效低约需 4 倍样本、多重性 / 探索性、不比较亚组内 P 值、按分层因子定义的亚组要去掉该分层、切点预设、小亚组）；tern 函数与 `glm` + `anova(test = "LRT")`
 
 待建：计数终点的负二项回归（如呼吸领域急性加重率）、一期 PK 统计（NCA、剂量比例性 power model、浓度-QTc）

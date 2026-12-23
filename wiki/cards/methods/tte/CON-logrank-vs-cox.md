@@ -2,7 +2,7 @@
 id: CON-logrank-vs-cox
 title: "log-rank 检验与 Cox 模型的分工（Log-rank Test vs Cox Model）"
 categories: [survival, log-rank, cox, hazard-ratio, proportional-hazards, sas]
-related: [CON-hazard-ratio, CON-null-hypothesis, CON-p-value, CON-test-statistic, CON-confirmatory-methods-overview, CON-confidence-interval, CON-stratified-randomization, WF-sample-size-calc, CON-ci-width, CON-sample-size-power, CON-survival-analysis-overview, MTH-kaplan-meier, CON-reliability-engineering, CON-km-logrank-cox-example, MTH-stratified-logrank, CON-hr-non-collapsibility, WF-stratified-cox-data]
+related: [CON-hazard-ratio, CON-null-hypothesis, CON-p-value, CON-test-statistic, CON-confirmatory-methods-overview, CON-confidence-interval, CON-stratified-randomization, WF-sample-size-calc, CON-ci-width, CON-sample-size-power, CON-survival-analysis-overview, MTH-kaplan-meier, CON-reliability-engineering, CON-km-logrank-cox-example, MTH-stratified-logrank, CON-hr-non-collapsibility, WF-stratified-cox-data, CON-likelihood]
 sources: ["Claude 对话（inbox: logrank_vs_cox.md）", "Claude 对话（inbox: CI_HR.md）", "Claude 对话（inbox: KM_log_rank_cox_1.md）"]
 status: draft
 updated: 2026-12-09

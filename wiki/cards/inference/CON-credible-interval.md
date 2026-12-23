@@ -2,7 +2,7 @@
 id: CON-credible-interval
 title: "置信区间 vs 贝叶斯可信区间（Confidence Interval vs Credible Interval）"
 categories: [inference, credible-interval, bayesian, frequentist, confidence-interval, prior, posterior, beta-distribution, reporting]
-related: [CON-confidence-interval, CON-response-rate, CON-dose-escalation-design, CON-distribution-family]
+related: [CON-confidence-interval, CON-response-rate, CON-dose-escalation-design, CON-distribution-family, CON-likelihood]
 sources: ["Claude 对话（inbox: CI_1.md）", "Claude 对话（inbox: CI_bayesian.md）"]
 status: draft
 updated: 2026-11-17

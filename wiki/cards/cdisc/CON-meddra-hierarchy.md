@@ -2,7 +2,7 @@
 id: CON-meddra-hierarchy
 title: "MedDRA 五层结构与 SDTM AE 编码变量：LLT / PT / HLT / HLGT / SOC、主 SOC 与 AEBODSYS（MedDRA Hierarchy）"
 categories: [cdisc, sdtm, meddra, adverse-event, coding, soc, pt, aedecod, aebodsys, safety, tlf]
-related: [CON-cdisc-variable-naming, CON-ae-severity-asev, CON-ae-causality-arel, CON-sae-criteria]
+related: [CON-cdisc-variable-naming, CON-ae-severity-asev, CON-ae-causality-arel, CON-sae-criteria, CON-incidence]
 sources: ["Claude 对话（inbox: medDRA_1.md）"]
 status: draft
 updated: 2026-11-20

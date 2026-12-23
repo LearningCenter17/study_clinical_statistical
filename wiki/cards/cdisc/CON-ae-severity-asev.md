@@ -2,7 +2,7 @@
 id: CON-ae-severity-asev
 title: "AE 严重程度：AESEV 与 ASEV 的区别、ASEVN，以及 severity ≠ seriousness（AE Severity: AESEV vs ASEV）"
 categories: [cdisc, sdtm, adam, adae, adverse-event, severity, aesev, asev, aeser, sae, ctcae, safety, tlf]
-related: [CON-cdisc-variable-naming, CON-meddra-hierarchy, CON-ordinal-data, CON-ae-causality-arel, CON-sae-criteria, WF-pregnancy-reporting, CON-partial-date-imputation]
+related: [CON-cdisc-variable-naming, CON-meddra-hierarchy, CON-ordinal-data, CON-ae-causality-arel, CON-sae-criteria, WF-pregnancy-reporting, CON-partial-date-imputation, CON-incidence]
 sources: ["Claude 对话（inbox: AESEV_ASEV.md）"]
 status: draft
 updated: 2026-11-20
